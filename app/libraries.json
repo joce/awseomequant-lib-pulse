@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-23T02:02:24+00:00",
+  "as_of": "2026-12-03T22:04:56+00:00",
   "source": "https://github.com/wilsonfreitas/awesome-quant/blob/main/README.md",
   "method": "GitHub GraphQL repository stars and newest published GitHub Release, including prereleases; HEAD/GET validation of primary and repository links.",
   "link_validation": {
@@ -8,425 +8,9 @@
       "https://deepalphabot.com": "HTTPError: HTTP Error 503: Service Unavailable",
       "https://edgarevents.com": "HTTPError: HTTP Error 530: <none>",
       "https://fxmacrodata.com/": "HTTPError: HTTP Error 403: Forbidden",
-      "https://github.com/27dream/mx-trader-bridge": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/AI4Finance-Foundation/FinRL": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/AIM-IT4/CustomDerivative": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/AccursedGalaxy/wasserstein-btc": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/AlbertoAlmuinha/garchmodels": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/AlgoVaultLabs/crypto-quant-signal-mcp": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ArturSepp/BloombergFetch": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ArturSepp/GoalBasedAllocation": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ArturSepp/OptimalPortfolios": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ArturSepp/QuantInvestStrats": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ArturSepp/StochVolModels": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ArturSepp/TrendFollowingSystems": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ArturSepp/VanillaOptionPricers": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ArturSepp/factorlasso": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/AsyncAlgoTrading/aat": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/AtlasLedger/smv-eeff": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Autonomous-Asset-Management-Agents/autonomous_": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Ax3lsk3r3/QuantVibe": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Beltran12138/evidence-deflator": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/BijectiveLabs/bitra": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Blankly-Finance/Blankly": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Blave-TW/blave-agent": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Blazing-Customs/factorweave-tools": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/BlitzTrading/dca-ladder-calculator": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Boulder-Investment-Technologies/lppls": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/BubbleParticles/Planar.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Causal64/stochastly-calculators": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/CompendiumFi/PENDAX-SDK": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/DepthSight-Pro/DepthSight": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Diabloluo/deadlatch": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/DrAshBooth/PyLOB": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Drakkar-Software/OctoBot": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Drakkar-Software/OctoBot-Script": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/DresdenGman/EPSILON-trading-simulator": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/DuFanYin/optra": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/EARNOVAGAMING/fxnewsbias-python": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/EMen11/swiss-finance-data": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/EarningsCall/earningscall-python": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Efixdata/exeria-charts": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ElMoorish/TriDomainMoE": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Fazel94/yfinance-ir": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Finance-broski/backtest-bias": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/FinanceData/FinanceDataReader": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/FinancePy-Org/FinancePy": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Fincept-Corporation/FinceptTerminal": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/FlashAlpha-lab/flashalpha-fill-simulator": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/FlashAlpha-lab/flashalpha-python": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/FlowLLM-AI/AxonX": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/GeiserX/IBKR-Telegram": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/GuntharDeNiro/gunbot-quant": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/HKUDS/Vibe-Trading": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/HasibVortex369/riskkit": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Heerozh/spectre": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/HephaestLab/TraderHarness": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/HimanshuJ16/Algo-Trading-Skills": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/IlyasFardaouix/finclaw": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/JPAurelio-creator/stochastic-calculus-labs": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/JTAmos/Indicators.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/JTAmos/Strategems.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/JTAmos/Temporal.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/JasGujral/Quantsbin": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Javier-Garzo/ern-wo-options-backtester": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Jebel-Quant/jquantstats": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/JerBouma/FinanceDatabase": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/JerBouma/FinanceToolkit": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/JuliaComputing/Miletus.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/JuliaData/DataFrames.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/JuliaQuant/MarketData.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/JuliaQuant/MarketTechnicals.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/JuliaStats/TimeSeries.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Julian-Beatty/Pyderivatives": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/JustinGuese/python_tradingbot_framework": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/JustinMShea/ExpectedReturns": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/KVignesh122/AssetNewsSentimentAnalyzer": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/KVignesh122/trademux-examples": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Karthik005/yfinance-api": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Keenan-ux/implied-expectations": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Kernel-Hunter/kandle": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/LenkaV/CIF": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/LuxAlgo/PineTS": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/MarcusRainbow/Haxcel": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/MarcusRainbow/QuantMath": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Marigold/universal-portfolios": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/MarvinRey7879/honest-signals": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/MathisWellmann/lfest-rs": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Stochastly/stochastly-calculators": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Timonkru/gamma-seed": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/TomasKoutek/pystlouisfed": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/UniRate-API/unirate-api-python": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Veroq-ai/veroq-python": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Viraj-Nigwekar/multi-axis-robust-portfolio-optimization": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/YichengYang-Ethan/bigtech-ai-stakes": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ZachLiuGIS/stock_extractor": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/Zhanghanser/quantify": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ZiwayZhao/agent-coworker": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/abbass2/pyqstrat": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/achillesrasquinha/bulbea": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ajhpark/ib_nope": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ajtgjmdjp/edinet-mcp": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ajtgjmdjp/estat-mcp": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ajtgjmdjp/tdnet-disclosure-mcp": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/akarat/exchange": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/akashaero/Intrinsic-Value-Calculator": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/akfamily/akshare": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/al1enjesus/polymarket-whales": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/alex-jb/orallexa-ai-trading-agent": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/alexanderwanyoike/the0": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/alexgolec/tda-api": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/alexiosg/rmgarch": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/alexiosg/rugarch": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/alforge-labs/alpha-forge-mcp": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/alkaline-ml/pmdarima": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/alpacahq/pipeline-live": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/alpacahq/pylivetrader": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/alpha-miner/Finance-Python": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/alphaassay/mcp": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/alphasmo/alphasmo-tools": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/alvarobartt/investpy": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/alwank/disclosure-alpha": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/alwank/etfray": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/amitesh-m/wealthville-integrations": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/arhancanli/alphac": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/arhancanli/canli-backtest": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/arhancanli/canli-pit-lake": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/arnjesix/stratcorealpha-pine-repaint-check": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/arteemg/AutoHypothesis": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/artyyouth/r-quant": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/asavinov/intelligent-trading-bot": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/atilaahmettaner/tradingview-mcp": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/attack68/rateslib": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/auto-differentiation/QuantLib-Risks-Py": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/auto-differentiation/QuantLibAAD-Py": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/auto-differentiation/xad-py": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/avelkoski/FRB": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/avhz/RustQuant": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/awslabs/gluonts": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/barter-rs/barter-rs": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/bashtage/arch": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/bbcho/risktools-dev": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/bcosm/backtester-mcp": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/beepboop2025/market-brief": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/beepboop2025/noisefloor": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/beepboop2025/seiche": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/benjaminmgross/visualize-wealth": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/bhftbootcamp/CcyConv.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/bhftbootcamp/CryptoExchangeAPIs.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/bhftbootcamp/LightweightCharts.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/bhftbootcamp/TimeArrays.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/bigcan/sharpen": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/billionerleha-111/Tolmachev-Netcode-SDK": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/blankly-finance/blankly": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/blenezet/credule": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/blue-yonder/tsfresh": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/boundedvariation/quantfin": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/bpsmith/pybbg": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/bpsmith/tia": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/braverock/FactorAnalytics": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/braverock/PerformanceAnalytics": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/braverock/PortfolioAnalytics": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/braverock/blotter": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/braverock/quantstrat": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/brotto/crng": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/bsdz/yabte": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/bukosabino/ta": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/business-science/tibbletime": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/business-science/tidyquant": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/business-science/timetk": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/carsonchou/tw-stock-radar": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ccxt/ccxt": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/celineycn/quantdata-plugin": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/cerlymarco/tsmoothie": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/cesabici-bit/omni-oracle": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/charlieyanhx/exitkit": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/choucrifahed/quantscale": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/chrisconlan/algorithmic-trading-with-python": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/christianpichichero-max/pit-fundamentals": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/cinar/indicator": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/cinar/indicatorts": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/cirla/tulipy": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/cjroth/rebalance": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/cloudQuant/backtrader": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/cloudQuant/fincore": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/cloudsealed/JIT-Optimization-Engine": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/coding-kitties/investing-algorithm-framework": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/coinpaprika/coinpaprika-api-python-client": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/coinpaprika/dexpaprika-sdk-python": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/constverum/Quantdom": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/crypto-lake/lake-api": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/cttn/Stockex": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/cuemacro/findatapy": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/cuemacro/finmarketpy": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/davidastephens/pandas-finance": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/dbrojas/optlib": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/dcajasn/Riskfolio-Lib": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/defeat-beta/defeatbeta-api": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/deltaray-io/kelly-criterion": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/demandai/ai-quant-agents": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/depthsight-pro/depthsight": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/devexperts/dxcharts-lite": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/dgerlanc/portfolio": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/dgunning/edgartools": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/domokane/FinancePy": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/donnywin85/cl-lp-rotation-scanner": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/donnywin85/perp-funding-collector": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/dpguthrie/yahooquery": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/dppalomar/covFactorModel": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/dppalomar/riskParityPortfolio": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/dppalomar/sparseEigen": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/dppalomar/sparseIndexTracking": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/dr-leo/pandaSDMX": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/duelstocks/duel-algorithm": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/dzianisv/mkt-alerts": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ebradyjobory/finance.js": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/eddelbuettel/rquantlib": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/eddelbuettel/td": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/edouardpoitras/NowTrade": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/edtechre/pybroker": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/eduair94/cambio-uruguay": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ematvey/pybacktest": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/eminsk/yfinance-ta-patterns": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/enthought/pyql": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/enzoampil/fastquant": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/eslazarev/pricehub": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/eslazarev/purged-cross-validation": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/eyenoticeall/Lacuna": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/facebook/prophet": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/fasiondog/hikyuu": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/federicomariamassari/financial-engineering": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/felixfan/FinCal": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/femtotrader/OnlinePortfolioAnalytics.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/femtotrader/OnlineResamplers.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/femtotrader/OnlineTechnicalIndicators.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/femtotrader/TALib.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/femtotrader/TimeFrames.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/femtotrader/pandas_talib": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/finmath/finmath-lib": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/finsignals/finsignals-python": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/fja05680/pinkfish": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/fmilthaler/FinQuant": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/fonrex/fonrex": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/foolcage/fooltrader": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/fortitudo-tech/fortitudo.tech": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/frankcash/Scala-Quant": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/fremantle-industries/prop": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/fremantle-industries/tai": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/fremantle-industries/workbench": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/freqtrade/freqtrade": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/frgomes/jquantlib": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/fumitoh/modelx": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/functime-org/functime": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/fxmacrodata/fxmacrodata": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/g-gundam/TechnicalIndicatorCharts.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/garroshub/portfolio-risk-lab": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/gbeced/basana": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/gbeced/pyalgotrade": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/gerrymanoim/exchange_calendars": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ghostfolio/ghostfolio": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/gloom-sh/gloomberb": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/godzilla-foundation/godzilla-community": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/goldmansachs/gs-quant": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/google/tf-quant-finance": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/grahammccain/chart-library-mcp": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/groovg/itch-book": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/hbhqq9/bde-score": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/heykav/vanna": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/highfestiva/finplot": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/holaclea/dividend-data-toolkit": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/holdout-labs/ashare-data-immunity": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/holdout-labs/factor-qc": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/holdout-labs/falsification-ledger": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/holdout-labs/lesson-book": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/holdout-labs/lookahead-free": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/holdout-labs/pit-adjuster": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/hongtaocai/googlefinance": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/horustechltd/horus-flow-mcp": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/husainm97/quant-lab-alpha": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/hydrosquall/tiingo-python": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/imanuelcostigan/fmbasics": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/initial-d/ml-quant-trading": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/intrepidkarthi/orderbook": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jaablon/buried-events-parser": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/james-brand/korea-market-data": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jamescnowell/ticks": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jamestford/pyhood": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jangorecki/Rbitcoin": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jankrepl/deepdow": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jealous/cn_stock_src": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jeffrey-liang/quantitative": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jensnesten/rust_bt": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jkirkby3/PROJ_Option_Pricing_Matlab": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jkirkby3/fypy": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jmcnamara/XlsxWriter": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jmrichardson/tuneta": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/joequant/algobroker": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/john-friedman/datamule-python": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/johnbywater/quantdsl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/joseprupi/quantraserver": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/joshuaulrich/TTR": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/joshuaulrich/quantmod": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/joshuaulrich/xts": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jrmeier/fast-trade": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jsmidt/QuantPy": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jubeiargh/finlight-client-py": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jugaad-py/jugaad-data": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/jundizhou/easy-stock": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/kachence/polymm": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/kburrus64-max/prop-firm-rules": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/kentian742-creator/thesis-ci": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/kentmswood-ui/stockkit": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/kernc/backtesting.py": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/kieran-mackle/AutoTrader": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/lakshmiDRIP/DRIP": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/lavs9/quantwave": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/lequant40/portfolio_allocation_js": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/livetennisapi/livetennisapi-mcp": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/londonstrategicedge/lse-data": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/lsgro/quantcomponents": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/lucidcog/openbacktesting": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/makeev/alphai-mcp": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/makeev/alphai-tui": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/man-group/ArcticDB": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/man-group/dtale": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/manifoldbt/manifoldbt": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/maread99/market_analy": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/marfa77/cfa-frm-formula-sheets": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/marketlenstrade/marketlens-python": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/matplotlib/mplfinance": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/matrix-profile-foundation/matrixprofile": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/matthewgilbert/pdblp": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/matthiasgomolka/simfinapi": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/mementum/backtrader": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/mementum/bta-lib": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/meta/prophet": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/metaperl/binary-martingale": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/mhallsmoore/qstrader": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/michalperni11-gif/secfinapi-mcp": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/microsoft/qlib": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/mileswangs/pm-hftbacktest": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/mirror29/inalpha": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/momoddo/rulelint": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/morluto/jacobian": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/moshejs/32nds": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/moshejs/commitments-of-traders": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/moshejs/compounded-sofr": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/moshejs/day-count": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/moshejs/fx-value-date": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/moshejs/hagan-sabr": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/moshejs/newyorkfed": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/moshejs/sifma-holidays": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/moshejs/svi-vol-surface": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/moshejs/tips-index-ratio": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/moshejs/treasury-fiscaldata": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/moshejs/treasurydirect": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/moshejs/us-equity-market-calendar": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/mr-easy/streaming_indicators": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/msperlin/GetTDData": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/murraystokely/mortgagemath": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/muye1202/VerumTrade": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/myc0576/SmartMoney-Cub": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/mznowhere/btc-orderbook-research": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/nautechsystems/nautilus_trader": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/nazmiefearmutcu/Dive-into-Crypto": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/nazmiefearmutcu/dive-into-crypto": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/nazmiefearmutcu/showMe": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/nexusfinancial-dev/noedge-bench": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/nickelkr/yfi": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/nikhilxsunder/fedfred": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/nitinblue/income-desk": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/numpy/numpy": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/octavi42/prediction-market-maker": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/oliviermilla/Lucky.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/omichauhan-lgtm/quantitative-finance-tools": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/openbq-org/OpenBB": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/oraclemangle/polymarket-bot-lab": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/outcometick/outcometick-sdk-ts": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/pazzo83/QuantLib.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/pegasusTrader/PandoraTrader": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/pengpengyi92/dsh-quant": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/pineforge-4pass/pineforge-engine": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/pmorissette/bt": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/pmorissette/ffn": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/pmxt-dev/pmxt": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/poidasmith/xlloop": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/pola-rs/polars": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/polakowo/vectorbt": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/proompteng/bilig": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/pst-group/pysystemtrade": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/psyb0t/docker-wickworks": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/psyb0t/ibkr-httpapi": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/psyb0t/mt5-httpapi": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/pydata/pandas-datareader": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/python-excel/xlwt": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/quantbelt/jupyter-quant": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/quantmind/ccy": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/quantmind/dynts": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/quantopian/alphalens": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/quantopian/empyrical": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/quantopian/pyfolio": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/quantopian/zipline": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/quantrocket-llc/moonshot": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/quantrocket-llc/zipline-extensions": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/quantsbin/Quantsbin": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/quarkfin/qf-lib": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/rafa-rod/pytrendseries": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/rainx/pytdx": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ramuza0113-sketch/lumina-ai-hedge-fund": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ran404/bbgbridge": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ranaroussi/qtpylib": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ranaroussi/yfinance": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/raphaub-hub/SEXTANT": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/rbeeli/Fastback.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/rbeeli/RiskPerf.jl": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/rburkholder/trade-frame": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/redamancy231-create/etf-pattern-match-pybind11": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/rekurt/matching-engine": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/rgaveiga/optionlab": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/ricequant/rqalpha": "HTTPError: HTTP Error 429: Too Many Requests",
-      "https://github.com/rmbell09-lang/tradesight": "HTTPError: HTTP Error 429: Too Many Requests",
+      "https://github.com/holaclea/dividend-data-toolkit": "HTTPError: HTTP Error 404: Not Found",
+      "https://github.com/oraclemangle/polymarket-bot-lab": "HTTPError: HTTP Error 404: Not Found",
+      "https://github.com/rmcd1024/derivmkts": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/robcarver17/systematictradingexamples": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/romanmichaelpaolucci/Q-Fin": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/rootSunc/CNEquity": "HTTPError: HTTP Error 429: Too Many Requests",
@@ -434,12 +18,14 @@
       "https://github.com/rsheftel/pandas_market_calendars": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/rsvp/fecon235": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/rufeng0411/Nova-TradingAgent": "HTTPError: HTTP Error 429: Too Many Requests",
+      "https://github.com/runmat-org/runmat": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/rust-dd/stochastic-rs": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/rytjy/backtest-audit-kit": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/s0ap/gs-quantitative-strategies-research-notes": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/samirasadov28-code/PolyMind": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/santoshlite/EigenLedger": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/scipy/scipy": "HTTPError: HTTP Error 429: Too Many Requests",
+      "https://github.com/scrtlabs/catalyst": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/shingou-io/shingou-integrations": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/shloksobti/alphafinch": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/sigmafieldlabs/finalytics": "HTTPError: HTTP Error 429: Too Many Requests",
@@ -486,6 +72,8 @@
       "https://github.com/tradytics/eiten": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/trendsmcp-ai/Trends-MCP": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/trustless-ai/agent-contracts-examples": "HTTPError: HTTP Error 429: Too Many Requests",
+      "https://github.com/ts-kontakt/antback": "HTTPError: HTTP Error 429: Too Many Requests",
+      "https://github.com/twowaymind/orderflow-metrics": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/unageanu/jiji2": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/varrdinc/varrd": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/vbkotecha/agentservices-api": "HTTPError: HTTP Error 429: Too Many Requests",
@@ -514,6 +102,7 @@
       "https://github.com/yahoofinancelive/yliveticker": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/yeh2017/QFO-Quant-Platform": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/yellowbean/AbsBox": "HTTPError: HTTP Error 429: Too Many Requests",
+      "https://github.com/ymyke/pypme": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/ymyke/tessa": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/ynouri/pysabr": "HTTPError: HTTP Error 429: Too Many Requests",
       "https://github.com/yupoet/aurumq-rl": "HTTPError: HTTP Error 429: Too Many Requests",
@@ -538,7 +127,7 @@
       "description": "— NumPy is the fundamental package for scientific computing with Python.",
       "repo": "numpy/numpy",
       "repo_url": "https://github.com/numpy/numpy",
-      "stars": 33456,
+      "stars": 33626,
       "archived": false,
       "release": {
         "tagName": "v2.5.5",
@@ -560,7 +149,7 @@
       "description": "— SciPy (pronounced “Sigh Pie”) is a Python-based ecosystem of open-source software for mathematics, science, and engineering.",
       "repo": "scipy/scipy",
       "repo_url": "https://github.com/scipy/scipy",
-      "stars": 15241,
+      "stars": 15281,
       "archived": false,
       "release": {
         "tagName": "v1.18.1",
@@ -582,14 +171,14 @@
       "description": "— pandas is an open source, BSD-licensed library providing high-performance, easy-to-use data structures and data analysis tools for the Python programming language.",
       "repo": "pandas-dev/pandas",
       "repo_url": "https://github.com/pandas-dev/pandas",
-      "stars": 50603,
+      "stars": 50742,
       "archived": false,
       "release": {
-        "tagName": "v3.1.1",
-        "publishedAt": "2026-11-04T15:46:25Z",
-        "createdAt": "2026-11-04T14:41:31Z",
+        "tagName": "v3.1.2",
+        "publishedAt": "2026-11-30T18:03:38Z",
+        "createdAt": "2026-11-30T16:43:57Z",
         "isPrerelease": false,
-        "url": "https://github.com/pandas-dev/pandas/releases/tag/v3.1.1"
+        "url": "https://github.com/pandas-dev/pandas/releases/tag/v3.1.2"
       },
       "status": "released"
     },
@@ -604,14 +193,14 @@
       "description": "— Polars is a blazingly fast DataFrame library for manipulating structured data.",
       "repo": "pola-rs/polars",
       "repo_url": "https://github.com/pola-rs/polars",
-      "stars": 40438,
+      "stars": 40693,
       "archived": false,
       "release": {
-        "tagName": "py-2.1.0",
-        "publishedAt": "2026-10-25T18:24:39Z",
-        "createdAt": "2026-10-25T14:18:24Z",
+        "tagName": "polars-cli-0.10.0",
+        "publishedAt": "2026-12-01T15:48:40Z",
+        "createdAt": "2026-11-30T15:15:14Z",
         "isPrerelease": false,
-        "url": "https://github.com/pola-rs/polars/releases/tag/py-2.1.0"
+        "url": "https://github.com/pola-rs/polars/releases/tag/polars-cli-0.10.0"
       },
       "status": "released"
     },
@@ -658,7 +247,7 @@
       "description": "— SymPy is a Python library for symbolic mathematics.",
       "repo": "sympy/sympy",
       "repo_url": "https://github.com/sympy/sympy",
-      "stars": 15120,
+      "stars": 15162,
       "archived": false,
       "release": {
         "tagName": "sympy-1.15.0rc3",
@@ -680,7 +269,7 @@
       "description": "— Probabilistic Programming in Python: Bayesian Modeling and Probabilistic Machine Learning with Theano.",
       "repo": "pymc-devs/pymc",
       "repo_url": "https://github.com/pymc-devs/pymc",
-      "stars": 9851,
+      "stars": 9869,
       "archived": false,
       "release": {
         "tagName": "v6.4.0",
@@ -724,14 +313,14 @@
       "description": "— High performance datastore for time series and tick data.",
       "repo": "man-group/ArcticDB",
       "repo_url": "https://github.com/man-group/ArcticDB",
-      "stars": 2657,
+      "stars": 2680,
       "archived": false,
       "release": {
-        "tagName": "v7.1.0+man1",
-        "publishedAt": "2026-11-18T16:44:03Z",
-        "createdAt": "2026-11-18T15:22:01Z",
-        "isPrerelease": true,
-        "url": "https://github.com/man-group/ArcticDB/releases/tag/v7.1.0%2Bman1"
+        "tagName": "v7.1.1",
+        "publishedAt": "2026-12-01T08:26:42Z",
+        "createdAt": "2026-11-30T09:45:38Z",
+        "isPrerelease": false,
+        "url": "https://github.com/man-group/ArcticDB/releases/tag/v7.1.1"
       },
       "status": "released"
     },
@@ -768,7 +357,7 @@
       "description": "— eXtensible Time Series: Provide for uniform handling of R's different time-based data classes by extending zoo, maximizing native format information preservation and allowing for user level customization and extension, while simplifying cross-class interoperability.",
       "repo": "joshuaulrich/xts",
       "repo_url": "https://github.com/joshuaulrich/xts",
-      "stars": 224,
+      "stars": 225,
       "archived": false,
       "release": {
         "tagName": "v0.14.3",
@@ -790,7 +379,7 @@
       "description": "— Extension of data.frame: Fast aggregation of large data (e.g. 100GB in RAM), fast ordered joins, fast add/modify/delete of columns by group using no copies at all, list columns and a fast file reader (fread). Offers a natural and flexible syntax, for faster development.",
       "repo": "Rdatatable/data.table",
       "repo_url": "https://github.com/Rdatatable/data.table",
-      "stars": 3930,
+      "stars": 3931,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -946,7 +535,7 @@
       "description": "— In-memory tabular data in Julia.",
       "repo": "JuliaData/DataFrames.jl",
       "repo_url": "https://github.com/JuliaData/DataFrames.jl",
-      "stars": 1844,
+      "stars": 1846,
       "archived": false,
       "release": {
         "tagName": "v1.8.3",
@@ -1013,7 +602,7 @@
       "description": "— Exact computation and conjecture testing across polynomial maps, linear algebra, and graph algorithms for agent-driven mathematical research.",
       "repo": "morluto/jacobian",
       "repo_url": "https://github.com/morluto/jacobian",
-      "stars": 375,
+      "stars": 383,
       "archived": false,
       "release": {
         "tagName": "jacobian-v0.23.0",
@@ -1035,7 +624,7 @@
       "description": "— QuantLib's Python port.",
       "repo": "enthought/pyql",
       "repo_url": "https://github.com/enthought/pyql",
-      "stars": 1356,
+      "stars": 1359,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -1051,7 +640,7 @@
       "description": "— vollib is a python library for calculating option prices, implied volatility and greeks.",
       "repo": "vollib/vollib",
       "repo_url": "https://github.com/vollib/vollib",
-      "stars": 1045,
+      "stars": 1047,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -1067,7 +656,7 @@
       "description": "— vollib Python implementation.",
       "repo": "vollib/py_vollib",
       "repo_url": "https://github.com/vollib/py_vollib",
-      "stars": 448,
+      "stars": 450,
       "archived": false,
       "release": {
         "tagName": "v1.0.7",
@@ -1133,7 +722,7 @@
       "description": "— Pricing analytics and Monte Carlo simulation for stochastic volatility models, including the log-normal SV model and the Heston model.",
       "repo": "ArturSepp/StochVolModels",
       "repo_url": "https://github.com/ArturSepp/StochVolModels",
-      "stars": 241,
+      "stars": 244,
       "archived": false,
       "release": {
         "tagName": "v2.18.8",
@@ -1155,7 +744,7 @@
       "description": "— A framework for quantitative finance In python.",
       "repo": "jsmidt/QuantPy",
       "repo_url": "https://github.com/jsmidt/QuantPy",
-      "stars": 1085,
+      "stars": 1091,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -1193,7 +782,7 @@
       "description": "— A financial function library for Python.",
       "repo": "pmorissette/ffn",
       "repo_url": "https://github.com/pmorissette/ffn",
-      "stars": 2700,
+      "stars": 2704,
       "archived": false,
       "release": {
         "tagName": "v1.4.1",
@@ -1215,7 +804,7 @@
       "description": "— Lightweight Python library for assembling and analyzing financial data.",
       "repo": "GriffinAustin/pynance",
       "repo_url": "https://github.com/GriffinAustin/pynance",
-      "stars": 489,
+      "stars": 488,
       "archived": false,
       "release": {
         "tagName": "1.0.0",
@@ -1275,7 +864,7 @@
       "description": "— A Python Finance Library that focuses on the pricing and risk-management of Financial Derivatives, including fixed-income, equity, FX and credit derivatives.",
       "repo": "FinancePy-Org/FinancePy",
       "repo_url": "https://github.com/FinancePy-Org/FinancePy",
-      "stars": 3239,
+      "stars": 3247,
       "archived": false,
       "release": {
         "tagName": "V1.1.2",
@@ -1297,14 +886,14 @@
       "description": "— Python toolkit for quantitative finance.",
       "repo": "goldmansachs/gs-quant",
       "repo_url": "https://github.com/goldmansachs/gs-quant",
-      "stars": 14316,
+      "stars": 14577,
       "archived": false,
       "release": {
-        "tagName": "release-2.2.6",
-        "publishedAt": "2026-11-18T10:56:14Z",
-        "createdAt": "2026-11-18T10:35:49Z",
+        "tagName": "release-2.3.4",
+        "publishedAt": "2026-11-27T11:31:55Z",
+        "createdAt": "2026-11-27T11:21:25Z",
         "isPrerelease": false,
-        "url": "https://github.com/goldmansachs/gs-quant/releases/tag/release-2.2.6"
+        "url": "https://github.com/goldmansachs/gs-quant/releases/tag/release-2.3.4"
       },
       "status": "released"
     },
@@ -1335,7 +924,7 @@
       "description": "— Applications of Monte Carlo methods to financial engineering projects, in Python.",
       "repo": "federicomariamassari/financial-engineering",
       "repo_url": "https://github.com/federicomariamassari/financial-engineering",
-      "stars": 558,
+      "stars": 557,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -1351,7 +940,7 @@
       "description": "— A library for financial options pricing written in Python.",
       "repo": "dbrojas/optlib",
       "repo_url": "https://github.com/dbrojas/optlib",
-      "stars": 1642,
+      "stars": 1644,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -1367,7 +956,7 @@
       "description": "— High-performance TensorFlow library for quantitative finance.",
       "repo": "google/tf-quant-finance",
       "repo_url": "https://github.com/google/tf-quant-finance",
-      "stars": 5582,
+      "stars": 5587,
       "archived": false,
       "release": {
         "tagName": "v0.0.1-dev9",
@@ -1405,7 +994,7 @@
       "description": "— A Python library for mathematical finance.",
       "repo": "romanmichaelpaolucci/Q-Fin",
       "repo_url": "https://github.com/romanmichaelpaolucci/Q-Fin",
-      "stars": 680,
+      "stars": 684,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -1481,7 +1070,7 @@
       "description": "— A Python based library to model cashflow for structured product like Asset-backed securities (ABS) and Mortgage-backed securities (MBS).",
       "repo": "yellowbean/AbsBox",
       "repo_url": "https://github.com/yellowbean/AbsBox",
-      "stars": 73,
+      "stars": 74,
       "archived": false,
       "release": {
         "tagName": "v0.26.0",
@@ -1563,7 +1152,7 @@
       "description": "— A fixed income library for pricing bonds and bond futures, and derivatives such as IRS, cross-currency and FX swaps.",
       "repo": "attack68/rateslib",
       "repo_url": "https://github.com/attack68/rateslib",
-      "stars": 373,
+      "stars": 372,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -1639,7 +1228,7 @@
       "description": "— A Python library for evaluating option trading strategies.",
       "repo": "rgaveiga/optionlab",
       "repo_url": "https://github.com/rgaveiga/optionlab",
-      "stars": 592,
+      "stars": 599,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -1759,7 +1348,7 @@
       "description": "— Quantitative Financial Modelling Framework.",
       "repo": "joshuaulrich/quantmod",
       "repo_url": "https://github.com/joshuaulrich/quantmod",
-      "stars": 909,
+      "stars": 910,
       "archived": false,
       "release": {
         "tagName": "v0.4.29",
@@ -2109,7 +1698,7 @@
       "description": "— Fixed income tools for R.",
       "repo": "wilsonfreitas/R-fixedincome",
       "repo_url": "https://github.com/wilsonfreitas/R-fixedincome",
-      "stars": 64,
+      "stars": 65,
       "archived": false,
       "release": {
         "tagName": "v0.0.4",
@@ -2175,7 +1764,7 @@
       "description": "— Modern open-source analytics and market risk library designed and written in Java.",
       "repo": "tradingtechnologies/Strata",
       "repo_url": "https://github.com/tradingtechnologies/Strata",
-      "stars": 1003,
+      "stars": 1008,
       "archived": false,
       "release": {
         "tagName": "v2.12.78",
@@ -2213,7 +1802,7 @@
       "description": "— Java library with algorithms and methodologies related to mathematical finance.",
       "repo": "finmath/finmath-lib",
       "repo_url": "https://github.com/finmath/finmath-lib",
-      "stars": 592,
+      "stars": 593,
       "archived": false,
       "release": {
         "tagName": "finmath-lib-4.1.2",
@@ -2273,7 +1862,7 @@
       "description": "— A JavaScript library for common financial calculations.",
       "repo": "ebradyjobory/finance.js",
       "repo_url": "https://github.com/ebradyjobory/finance.js",
-      "stars": 1270,
+      "stars": 1269,
       "archived": false,
       "release": {
         "tagName": "v4.1.0",
@@ -2529,7 +2118,7 @@
       "description": "— Quantitative finance library written in Rust.",
       "repo": "avhz/RustQuant",
       "repo_url": "https://github.com/avhz/RustQuant",
-      "stars": 1847,
+      "stars": 1852,
       "archived": false,
       "release": {
         "tagName": "RustQuant_stochastics-v0.4.0",
@@ -2552,7 +2141,7 @@
       "description": "— Quantitative finance library with 130+ stochastic processes, option pricing and calibration, volatility surfaces and copulas, SIMD/GPU accelerated with Python bindings.",
       "repo": "rust-dd/stochastic-rs",
       "repo_url": "https://github.com/rust-dd/stochastic-rs",
-      "stars": 202,
+      "stars": 203,
       "archived": false,
       "release": {
         "tagName": "v3.0.0-rc.5",
@@ -2590,7 +2179,7 @@
       "description": "— Records an EMA-cross signal during realtime bars and marks signals absent at the confirmed close.",
       "repo": "arnjesix/stratcorealpha-pine-repaint-check",
       "repo_url": "https://github.com/arnjesix/stratcorealpha-pine-repaint-check",
-      "stars": 0,
+      "stars": 1,
       "archived": false,
       "release": {
         "tagName": "v0.1.0",
@@ -2734,7 +2323,7 @@
       "description": "— Python wrapper for TA-Lib (<https://ta-lib.org/>).",
       "repo": "TA-Lib/ta-lib-python",
       "repo_url": "https://github.com/TA-Lib/ta-lib-python",
-      "stars": 12425,
+      "stars": 12457,
       "archived": false,
       "release": {
         "tagName": "v0.8.3",
@@ -2756,7 +2345,7 @@
       "description": "— Technical Analysis Library using Pandas (Python).",
       "repo": "bukosabino/ta",
       "repo_url": "https://github.com/bukosabino/ta",
-      "stars": 5260,
+      "stars": 5272,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -2816,7 +2405,7 @@
       "description": "— Technical Trading Rules.",
       "repo": "joshuaulrich/TTR",
       "repo_url": "https://github.com/joshuaulrich/TTR",
-      "stars": 351,
+      "stars": 352,
       "archived": false,
       "release": {
         "tagName": "v0.24.4",
@@ -2876,7 +2465,7 @@
       "description": "— Visualize OnlineTechnicalIndicators.jl using LightweightCharts.jl.",
       "repo": "g-gundam/TechnicalIndicatorCharts.jl",
       "repo_url": "https://github.com/g-gundam/TechnicalIndicatorCharts.jl",
-      "stars": 9,
+      "stars": 10,
       "archived": false,
       "release": {
         "tagName": "v1.0.2",
@@ -2942,14 +2531,14 @@
       "description": "— A Java library for technical analysis.",
       "repo": "ta4j/ta4j",
       "repo_url": "https://github.com/ta4j/ta4j",
-      "stars": 2535,
+      "stars": 2546,
       "archived": false,
       "release": {
-        "tagName": "0.29.0",
-        "publishedAt": "2026-11-16T21:35:06Z",
-        "createdAt": "2026-11-16T21:25:38Z",
+        "tagName": "0.30.1",
+        "publishedAt": "2026-11-30T21:19:16Z",
+        "createdAt": "2026-11-30T21:02:09Z",
         "isPrerelease": false,
-        "url": "https://github.com/ta4j/ta4j/releases/tag/0.29.0"
+        "url": "https://github.com/ta4j/ta4j/releases/tag/0.30.1"
       },
       "status": "released"
     },
@@ -2964,14 +2553,14 @@
       "description": "— Indicator is a TypeScript module providing various stock technical analysis indicators, strategies, and a backtest framework for trading.",
       "repo": "cinar/indicatorts",
       "repo_url": "https://github.com/cinar/indicatorts",
-      "stars": 481,
+      "stars": 482,
       "archived": false,
       "release": {
-        "tagName": "v2.6.1",
-        "publishedAt": "2026-11-09T19:33:00Z",
-        "createdAt": "2026-11-09T19:32:51Z",
+        "tagName": "v2.6.2",
+        "publishedAt": "2026-11-30T22:00:49Z",
+        "createdAt": "2026-11-30T22:00:42Z",
         "isPrerelease": false,
-        "url": "https://github.com/cinar/indicatorts/releases/tag/v2.6.1"
+        "url": "https://github.com/cinar/indicatorts/releases/tag/v2.6.2"
       },
       "status": "released"
     },
@@ -2986,7 +2575,7 @@
       "description": "— Dependency-free technical indicators (RSI, MACD, Bollinger, ATR, ADX, Ichimoku, SuperTrend…) with hand-verifiable tests, open datasets with provenance and reproducible behaviour reports.",
       "repo": "Pinxitu/technical-indicators",
       "repo_url": "https://github.com/Pinxitu/technical-indicators",
-      "stars": 0,
+      "stars": 1,
       "archived": false,
       "release": {
         "tagName": "v0.1.0",
@@ -3008,7 +2597,7 @@
       "description": "— Orderflow trade aggregator for building Footprint Candles from exchange websocket data.",
       "repo": "tiagosiebler/orderflow",
       "repo_url": "https://github.com/tiagosiebler/orderflow",
-      "stars": 86,
+      "stars": 88,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -3024,14 +2613,14 @@
       "description": "— IndicatorGo is a Golang module providing various stock technical analysis indicators, strategies, and a backtest framework for trading.",
       "repo": "cinar/indicator",
       "repo_url": "https://github.com/cinar/indicator",
-      "stars": 1923,
+      "stars": 1932,
       "archived": false,
       "release": {
-        "tagName": "v2.1.46",
-        "publishedAt": "2026-11-12T05:36:00Z",
-        "createdAt": "2026-11-12T05:33:32Z",
+        "tagName": "v2.1.47",
+        "publishedAt": "2026-11-30T21:47:24Z",
+        "createdAt": "2026-11-24T16:00:52Z",
         "isPrerelease": false,
-        "url": "https://github.com/cinar/indicator/releases/tag/v2.1.46"
+        "url": "https://github.com/cinar/indicator/releases/tag/v2.1.47"
       },
       "status": "released"
     },
@@ -3090,7 +2679,7 @@
       "description": "— Financial market primitives in Rust: Price/Quantity/Symbol newtypes, BTreeMap order book, OHLCV aggregation, SMA/EMA/RSI indicators, position ledger with PnL, and composable risk monitor.",
       "repo": "Mattbusel/fin-primitives",
       "repo_url": "https://github.com/Mattbusel/fin-primitives",
-      "stars": 18,
+      "stars": 19,
       "archived": false,
       "release": {
         "tagName": "v3.9.0",
@@ -3119,14 +2708,14 @@
       "description": "— Streaming-first technical-analysis library with a Rust core: 514 indicators updating in O(1) per tick, with bit-exact batch-vs-streaming results.",
       "repo": "wickra-lib/wickra",
       "repo_url": "https://github.com/wickra-lib/wickra",
-      "stars": 79,
+      "stars": 80,
       "archived": false,
       "release": {
-        "tagName": "v2.1.1",
-        "publishedAt": "2026-10-28T09:14:02Z",
-        "createdAt": "2026-10-28T04:21:07Z",
+        "tagName": "v2.2.1",
+        "publishedAt": "2026-11-27T15:33:22Z",
+        "createdAt": "2026-11-27T14:59:15Z",
         "isPrerelease": false,
-        "url": "https://github.com/wickra-lib/wickra/releases/tag/v2.1.1"
+        "url": "https://github.com/wickra-lib/wickra/releases/tag/v2.2.1"
       },
       "status": "released"
     },
@@ -3145,11 +2734,11 @@
       "stars": 5,
       "archived": false,
       "release": {
-        "tagName": "v0.7.2",
-        "publishedAt": "2026-11-10T09:14:23Z",
-        "createdAt": "2026-11-10T07:52:38Z",
+        "tagName": "v0.7.3",
+        "publishedAt": "2026-11-27T22:17:24Z",
+        "createdAt": "2026-11-27T21:17:12Z",
         "isPrerelease": false,
-        "url": "https://github.com/psyb0t/docker-wickworks/releases/tag/v0.7.2"
+        "url": "https://github.com/psyb0t/docker-wickworks/releases/tag/v0.7.3"
       },
       "status": "released"
     },
@@ -3183,7 +2772,7 @@
       "description": "— Trading system and queue-exact order-book simulator on a C++20 actor framework; the same strategy runs in PCAP replay, paper trading and live, with CME MDP3 and iLink 3 handlers included.",
       "repo": "vincent212/kaspar-hft",
       "repo_url": "https://github.com/vincent212/kaspar-hft",
-      "stars": 59,
+      "stars": 86,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -3240,14 +2829,14 @@
       "description": "— Self-hosted platform for AI-assisted Python strategy development, backtesting, and paper and live trading across crypto exchanges and traditional brokers.",
       "repo": "OpenByteInc/QuantDinger",
       "repo_url": "https://github.com/OpenByteInc/QuantDinger",
-      "stars": 13916,
+      "stars": 14187,
       "archived": false,
       "release": {
-        "tagName": "v5.9.6",
-        "publishedAt": "2026-11-22T19:38:46Z",
-        "createdAt": "2026-11-22T19:17:38Z",
+        "tagName": "v6.0.7",
+        "publishedAt": "2026-12-03T07:34:42Z",
+        "createdAt": "2026-12-03T06:48:39Z",
         "isPrerelease": false,
-        "url": "https://github.com/OpenByteInc/QuantDinger/releases/tag/v5.9.6"
+        "url": "https://github.com/OpenByteInc/QuantDinger/releases/tag/v6.0.7"
       },
       "status": "released"
     },
@@ -3278,7 +2867,7 @@
       "description": "— Local-first macOS workbench for A-share and US stock strategy screening, paper trading, position sizing, and risk alerts with read-only broker integrations.",
       "repo": "zc6503204-collab/stock-strategy-dashboard",
       "repo_url": "https://github.com/zc6503204-collab/stock-strategy-dashboard",
-      "stars": 119,
+      "stars": 118,
       "archived": false,
       "release": {
         "tagName": "v0.1.0",
@@ -3300,14 +2889,14 @@
       "description": "— Trading-strategy research framework with iterative proposal generation, backtesting, SQLite memory, holdout evaluation, walk-forward experiments, and experimental genetic-algorithm and differential-evolution optimizers.",
       "repo": "OnePunchMonk/AgentQuant",
       "repo_url": "https://github.com/OnePunchMonk/AgentQuant",
-      "stars": 222,
+      "stars": 244,
       "archived": false,
       "release": {
-        "tagName": "v0.3.1",
-        "publishedAt": "2026-11-18T09:18:40Z",
-        "createdAt": "2026-11-17T15:10:25Z",
+        "tagName": "v0.3.3",
+        "publishedAt": "2026-11-27T18:35:32Z",
+        "createdAt": "2026-11-27T18:35:29Z",
         "isPrerelease": false,
-        "url": "https://github.com/OnePunchMonk/AgentQuant/releases/tag/v0.3.1"
+        "url": "https://github.com/OnePunchMonk/AgentQuant/releases/tag/v0.3.3"
       },
       "status": "released"
     },
@@ -3371,7 +2960,7 @@
       "description": "— Embeddable limit order book and matching engine with integer-exact pricing, a single-writer core and write-ahead-log crash recovery, plus a microstructure research harness whose order-flow-imbalance, Kyle's lambda and CVD studies are measured against simulator ground truth.",
       "repo": "intrepidkarthi/orderbook",
       "repo_url": "https://github.com/intrepidkarthi/orderbook",
-      "stars": 30,
+      "stars": 31,
       "archived": false,
       "release": {
         "tagName": "v0.29.0",
@@ -3427,14 +3016,14 @@
       "description": "— High-performance Rust-powered backtesting engine for quantitative research with parameter sweeps, walk-forward and Monte Carlo.",
       "repo": "manifoldbt/manifoldbt",
       "repo_url": "https://github.com/manifoldbt/manifoldbt",
-      "stars": 53,
+      "stars": 57,
       "archived": false,
       "release": {
-        "tagName": "v0.35.2",
-        "publishedAt": "2026-11-18T16:19:47Z",
-        "createdAt": "2026-11-18T16:19:44Z",
-        "isPrerelease": false,
-        "url": "https://github.com/manifoldbt/manifoldbt/releases/tag/v0.35.2"
+        "tagName": "v0.37.0rc1",
+        "publishedAt": "2026-12-03T21:50:23Z",
+        "createdAt": "2026-12-03T21:50:11Z",
+        "isPrerelease": true,
+        "url": "https://github.com/manifoldbt/manifoldbt/releases/tag/v0.37.0rc1"
       },
       "status": "released"
     },
@@ -3465,14 +3054,14 @@
       "description": "— Robinhood API client for unattended automation: after the first approved login, sessions renew from a stored refresh token with no password or device approval prompt. Covers stocks, equity and index options with Greeks, futures, IRA accounts, and the official Crypto Trading API.",
       "repo": "jamestford/pyhood",
       "repo_url": "https://github.com/jamestford/pyhood",
-      "stars": 25,
+      "stars": 27,
       "archived": false,
       "release": {
-        "tagName": "v0.14.0",
-        "publishedAt": "2026-11-19T19:10:12Z",
-        "createdAt": "2026-11-19T19:10:02Z",
+        "tagName": "v0.26.0",
+        "publishedAt": "2026-11-25T22:29:54Z",
+        "createdAt": "2026-11-25T22:29:26Z",
         "isPrerelease": false,
-        "url": "https://github.com/jamestford/pyhood/releases/tag/v0.14.0"
+        "url": "https://github.com/jamestford/pyhood/releases/tag/v0.26.0"
       },
       "status": "released"
     },
@@ -3519,7 +3108,7 @@
       "description": "— Binance-style trading terminal with multi-strategy backtesting and a real-time, signal-only decision desk for crypto, A-shares, and US stocks.",
       "repo": "Zhanghanser/quantify",
       "repo_url": "https://github.com/Zhanghanser/quantify",
-      "stars": 15,
+      "stars": 16,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -3535,14 +3124,14 @@
       "description": "— scikit-learn-compatible purged, group-purged, and combinatorial purged (CPCV) cross-validation, walk-forward splitting, and backtest-overfitting statistics (deflated and probabilistic Sharpe ratios, PBO, minimum backtest length) to prevent leakage and overfitting when backtesting trading strategies.",
       "repo": "eslazarev/purged-cross-validation",
       "repo_url": "https://github.com/eslazarev/purged-cross-validation",
-      "stars": 65,
+      "stars": 63,
       "archived": false,
       "release": {
-        "tagName": "v1.0.0",
-        "publishedAt": "2026-11-16T17:12:52Z",
-        "createdAt": "2026-11-16T17:08:30Z",
+        "tagName": "v1.0.4",
+        "publishedAt": "2026-12-02T12:54:28Z",
+        "createdAt": "2026-12-02T12:49:56Z",
         "isPrerelease": false,
-        "url": "https://github.com/eslazarev/purged-cross-validation/releases/tag/v1.0.0"
+        "url": "https://github.com/eslazarev/purged-cross-validation/releases/tag/v1.0.4"
       },
       "status": "released"
     },
@@ -3560,11 +3149,11 @@
       "stars": 10,
       "archived": false,
       "release": {
-        "tagName": "v1.36.0",
-        "publishedAt": "2026-11-20T11:42:08Z",
-        "createdAt": "2026-11-20T11:30:31Z",
+        "tagName": "v1.37.0",
+        "publishedAt": "2026-11-28T04:18:17Z",
+        "createdAt": "2026-11-28T04:06:02Z",
         "isPrerelease": false,
-        "url": "https://github.com/AlgoVaultLabs/crypto-quant-signal-mcp/releases/tag/v1.36.0"
+        "url": "https://github.com/AlgoVaultLabs/crypto-quant-signal-mcp/releases/tag/v1.37.0"
       },
       "status": "released"
     },
@@ -3601,14 +3190,14 @@
       "description": "— Unofficial CLI and async SDK for the Capital.com broker API: market data, guarded order execution, and real-time streaming.",
       "repo": "SimonTarara62/capitalcom-cli",
       "repo_url": "https://github.com/SimonTarara62/capitalcom-cli",
-      "stars": 2,
+      "stars": 3,
       "archived": false,
       "release": {
-        "tagName": "v0.6.2",
-        "publishedAt": "2026-06-15T17:07:36Z",
-        "createdAt": "2026-06-15T17:06:40Z",
+        "tagName": "v0.8.0",
+        "publishedAt": "2026-11-29T14:48:12Z",
+        "createdAt": "2026-11-29T14:47:39Z",
         "isPrerelease": false,
-        "url": "https://github.com/SimonTarara62/capitalcom-cli/releases/tag/v0.6.2"
+        "url": "https://github.com/SimonTarara62/capitalcom-cli/releases/tag/v0.8.0"
       },
       "status": "released"
     },
@@ -3723,7 +3312,7 @@
       "description": "— Self-hosted AI trading platform with strategy evolution, technical analysis, backtesting, and paper trading via Alpaca.",
       "repo": "rmbell09-lang/tradesight",
       "repo_url": "https://github.com/rmbell09-lang/tradesight",
-      "stars": 171,
+      "stars": 172,
       "archived": false,
       "release": {
         "tagName": "v1.2.0",
@@ -3746,14 +3335,14 @@
       "description": "— Autonomous trading system for crypto perpetuals, spot, tokenized stocks and prediction markets in which language models only propose and deterministic rules decide: code computes every figure, prices the full round trip before an order exists, sizes from the operator's risk at the stop, keeps exits at the exchange, and records each cycle with a per-file SHA-256 that can be re-verified.",
       "repo": "BijectiveLabs/bitra",
       "repo_url": "https://github.com/BijectiveLabs/bitra",
-      "stars": 47,
+      "stars": 55,
       "archived": false,
       "release": {
-        "tagName": "v0.14.0",
-        "publishedAt": "2026-11-11T15:25:51Z",
-        "createdAt": "2026-11-11T15:22:08Z",
+        "tagName": "v0.14.1",
+        "publishedAt": "2026-11-28T03:36:42Z",
+        "createdAt": "2026-11-28T03:33:41Z",
         "isPrerelease": false,
-        "url": "https://github.com/BijectiveLabs/bitra/releases/tag/v0.14.0"
+        "url": "https://github.com/BijectiveLabs/bitra/releases/tag/v0.14.1"
       },
       "status": "released"
     },
@@ -3768,7 +3357,7 @@
       "description": "— AI trading operating system with 9 ML models (RF, XGBoost, EMAformer, MOIRAI-2, Chronos-2, DDPM, PPO RL, GNN, LR) ranked by Sharpe ratio, Claude AI synthesis with dual-tier routing (~$0.003/analysis), real-time Next.js dashboard, Alpaca paper trading, and 277 automated tests.",
       "repo": "alex-jb/orallexa-ai-trading-agent",
       "repo_url": "https://github.com/alex-jb/orallexa-ai-trading-agent",
-      "stars": 72,
+      "stars": 73,
       "archived": false,
       "release": {
         "tagName": "v1.2.2",
@@ -3790,14 +3379,14 @@
       "description": "— Natural-language multi-agent finance research agent with 29 swarm presets, 70 skills, and 28 auto-discovered tools; 7 backtest engines covering A-shares/US/Crypto/Futures/Forex/Options plus a cross-market CompositeEngine with shared capital pool; 5-source auto-fallback data layer (tushare/okx/yfinance/akshare/ccxt); 17-tool MCP server; includes trade-journal behavioral diagnostics for 同花顺/东财/富途 exports.",
       "repo": "HKUDS/Vibe-Trading",
       "repo_url": "https://github.com/HKUDS/Vibe-Trading",
-      "stars": 38710,
+      "stars": 39573,
       "archived": false,
       "release": {
-        "tagName": "v0.1.19",
-        "publishedAt": "2026-11-05T11:38:28Z",
-        "createdAt": "2026-11-05T11:06:34Z",
+        "tagName": "v0.1.20",
+        "publishedAt": "2026-12-02T02:24:07Z",
+        "createdAt": "2026-12-02T02:22:27Z",
         "isPrerelease": false,
-        "url": "https://github.com/HKUDS/Vibe-Trading/releases/tag/v0.1.19"
+        "url": "https://github.com/HKUDS/Vibe-Trading/releases/tag/v0.1.20"
       },
       "status": "released"
     },
@@ -3812,7 +3401,7 @@
       "description": "— AI crypto trading bot for Bybit with 70.9% walk-forward validated accuracy on out-of-sample data, LightGBM + XGBoost ensemble with 72 ML features.",
       "repo": "stefanoviana/deepalpha",
       "repo_url": "https://github.com/stefanoviana/deepalpha",
-      "stars": 57,
+      "stars": 59,
       "archived": false,
       "release": {
         "tagName": "v11.0",
@@ -3835,7 +3424,7 @@
       "description": "— MIT-licensed desktop terminal for OKX USDT perpetuals that pairs live discretionary trading with systematic research: realtime WebSocket market data, 24 indicators, a market-wide radar, AI assistants with typed wake conditions, and a bundled Python runtime for 1-minute backtests. Permission modes (advisor / copilot / limited_auto) are enforced by the runtime rather than by the prompt, and demo and live credentials are isolated.",
       "repo": "xiazhi88/Desic-Terminal",
       "repo_url": "https://github.com/xiazhi88/Desic-Terminal",
-      "stars": 39,
+      "stars": 43,
       "archived": false,
       "release": {
         "tagName": "v0.4.0",
@@ -3857,14 +3446,14 @@
       "description": "— Self-hosted execution engine for algorithmic trading bots. Write strategies in Python, TypeScript, Rust, C++, C#, Scala, or Haskell and deploy with one command. Each bot runs in an isolated container with scheduled or streaming execution.",
       "repo": "alexanderwanyoike/the0",
       "repo_url": "https://github.com/alexanderwanyoike/the0",
-      "stars": 439,
+      "stars": 442,
       "archived": false,
       "release": {
-        "tagName": "v1.25.0",
-        "publishedAt": "2026-11-15T12:29:04Z",
-        "createdAt": "2026-11-15T12:27:25Z",
+        "tagName": "v1.26.0",
+        "publishedAt": "2026-11-30T20:03:05Z",
+        "createdAt": "2026-11-30T20:00:54Z",
         "isPrerelease": false,
-        "url": "https://github.com/alexanderwanyoike/the0/releases/tag/v1.25.0"
+        "url": "https://github.com/alexanderwanyoike/the0/releases/tag/v1.26.0"
       },
       "status": "released"
     },
@@ -3882,11 +3471,11 @@
       "stars": 3,
       "archived": false,
       "release": {
-        "tagName": "desktop-v0.7.2",
-        "publishedAt": "2026-11-17T20:28:40Z",
+        "tagName": "desktop-v0.7.3-rc4-beta",
+        "publishedAt": "2026-12-02T13:22:20Z",
         "createdAt": "2026-11-06T12:58:45Z",
-        "isPrerelease": false,
-        "url": "https://github.com/Autonomous-Asset-Management-Agents/autonomous_/releases/tag/desktop-v0.7.2"
+        "isPrerelease": true,
+        "url": "https://github.com/Autonomous-Asset-Management-Agents/autonomous_/releases/tag/desktop-v0.7.3-rc4-beta"
       },
       "status": "released"
     },
@@ -3901,14 +3490,14 @@
       "description": "— Framework for developing, backtesting, and deploying automated trading algorithms.",
       "repo": "coding-kitties/investing-algorithm-framework",
       "repo_url": "https://github.com/coding-kitties/investing-algorithm-framework",
-      "stars": 2252,
+      "stars": 2284,
       "archived": false,
       "release": {
-        "tagName": "v9.0.0",
-        "publishedAt": "2026-11-17T13:24:03Z",
-        "createdAt": "2026-11-17T13:23:20Z",
+        "tagName": "v9.1.1",
+        "publishedAt": "2026-12-03T08:59:52Z",
+        "createdAt": "2026-12-03T08:57:53Z",
         "isPrerelease": false,
-        "url": "https://github.com/coding-kitties/investing-algorithm-framework/releases/tag/v9.0.0"
+        "url": "https://github.com/coding-kitties/investing-algorithm-framework/releases/tag/v9.1.1"
       },
       "status": "released"
     },
@@ -3923,14 +3512,14 @@
       "description": "— Algorithmic trading framework where the same code runs for backtesting and live trading across stocks, options, crypto, futures, and forex with multiple brokers including Alpaca, Interactive Brokers, Tradier, and Schwab.",
       "repo": "Lumiwealth/lumibot",
       "repo_url": "https://github.com/Lumiwealth/lumibot",
-      "stars": 2247,
+      "stars": 2271,
       "archived": false,
       "release": {
-        "tagName": "v4.6.95",
-        "publishedAt": "2026-11-22T20:07:27Z",
-        "createdAt": "2026-11-22T19:55:44Z",
+        "tagName": "v4.6.116",
+        "publishedAt": "2026-12-02T10:02:38Z",
+        "createdAt": "2026-12-02T09:42:10Z",
         "isPrerelease": false,
-        "url": "https://github.com/Lumiwealth/lumibot/releases/tag/v4.6.95"
+        "url": "https://github.com/Lumiwealth/lumibot/releases/tag/v4.6.116"
       },
       "status": "released"
     },
@@ -3945,7 +3534,7 @@
       "description": "— QSTrader backtesting simulation engine.",
       "repo": "mhallsmoore/qstrader",
       "repo_url": "https://github.com/mhallsmoore/qstrader",
-      "stars": 3492,
+      "stars": 3494,
       "archived": false,
       "release": {
         "tagName": "v0.3.0",
@@ -3967,7 +3556,7 @@
       "description": "— Fully integrated backtesting, paper trading, and live deployment.",
       "repo": "blankly-finance/blankly",
       "repo_url": "https://github.com/blankly-finance/blankly",
-      "stars": 2484,
+      "stars": 2485,
       "archived": false,
       "release": {
         "tagName": "v1.18.0-beta",
@@ -3991,14 +3580,14 @@
       "description": "— macOS desktop workspace where your own Claude Code or Codex writes a trading strategy, backtests it with a Monte Carlo permutation test, a parameter-plateau scan and walk-forward, and runs it live through deterministic scheduled code with no LLM in the order loop (Binance, OKX, BingX, Gate.io, Bybit, paper trading).",
       "repo": "Blave-TW/blave-agent",
       "repo_url": "https://github.com/Blave-TW/blave-agent",
-      "stars": 363,
+      "stars": 391,
       "archived": false,
       "release": {
-        "tagName": "desktop-v0.1.58",
-        "publishedAt": "2026-11-21T12:05:25Z",
-        "createdAt": "2026-11-21T12:03:08Z",
+        "tagName": "desktop-v0.1.68",
+        "publishedAt": "2026-12-03T08:09:11Z",
+        "createdAt": "2026-12-03T07:04:05Z",
         "isPrerelease": false,
-        "url": "https://github.com/Blave-TW/blave-agent/releases/tag/desktop-v0.1.58"
+        "url": "https://github.com/Blave-TW/blave-agent/releases/tag/desktop-v0.1.68"
       },
       "status": "released"
     },
@@ -4013,7 +3602,7 @@
       "description": "— Pythonic algorithmic trading library.",
       "repo": "quantopian/zipline",
       "repo_url": "https://github.com/quantopian/zipline",
-      "stars": 20264,
+      "stars": 20290,
       "archived": false,
       "release": {
         "tagName": "1.4.1",
@@ -4035,7 +3624,7 @@
       "description": "— Zipline, a Pythonic Algorithmic Trading Library.",
       "repo": "stefan-jansen/zipline-reloaded",
       "repo_url": "https://github.com/stefan-jansen/zipline-reloaded",
-      "stars": 2021,
+      "stars": 2027,
       "archived": false,
       "release": {
         "tagName": "3.2.1",
@@ -4079,7 +3668,7 @@
       "description": "— Quantitative finance, and backtesting library.",
       "repo": "jeffrey-liang/quantitative",
       "repo_url": "https://github.com/jeffrey-liang/quantitative",
-      "stars": 66,
+      "stars": 67,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -4095,7 +3684,7 @@
       "description": "— Flexible Backtesting for Python.",
       "repo": "pmorissette/bt",
       "repo_url": "https://github.com/pmorissette/bt",
-      "stars": 3045,
+      "stars": 3046,
       "archived": false,
       "release": {
         "tagName": "v1.4.1",
@@ -4139,7 +3728,7 @@
       "description": "— Python Backtesting library for trading strategies.",
       "repo": "mementum/backtrader",
       "repo_url": "https://github.com/mementum/backtrader",
-      "stars": 23783,
+      "stars": 23857,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -4155,7 +3744,7 @@
       "description": "— Actively maintained, high-performance backtesting and live trading framework with AI-assisted strategy tooling (MCP server, skills, agent, web platform). Fork of backtrader.",
       "repo": "cloudQuant/backtrader",
       "repo_url": "https://github.com/cloudQuant/backtrader",
-      "stars": 217,
+      "stars": 219,
       "archived": false,
       "release": {
         "tagName": "v1.4.0",
@@ -4177,7 +3766,7 @@
       "description": "— Closed-form expected returns, Sharpe ratios, and skewness of trend-following systems, with complete implementations and multi-decade futures backtests.",
       "repo": "ArturSepp/TrendFollowingSystems",
       "repo_url": "https://github.com/ArturSepp/TrendFollowingSystems",
-      "stars": 35,
+      "stars": 38,
       "archived": false,
       "release": {
         "tagName": "v1.4.0",
@@ -4244,7 +3833,7 @@
       "description": "— Checks how much of an LLM trading backtest falls on or before the model's training cutoff and how many clean months a claimed Sharpe needs once the number of attempts is counted, with an MCP server and an evidence-adjusted leaderboard of public AI trading competitions.",
       "repo": "Beltran12138/evidence-deflator",
       "repo_url": "https://github.com/Beltran12138/evidence-deflator",
-      "stars": 1,
+      "stars": 2,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -4320,7 +3909,7 @@
       "description": "— Python library for backtesting trading strategies and analyzing financial markets.",
       "repo": "cuemacro/finmarketpy",
       "repo_url": "https://github.com/cuemacro/finmarketpy",
-      "stars": 3830,
+      "stars": 3831,
       "archived": false,
       "release": {
         "tagName": "v0.11.19",
@@ -4358,7 +3947,7 @@
       "description": "— the project using sql, pandas to provide an uniform and extendable way to record data, computing factors, select securities, backtesting, realtime trading and it could show all of them in clearly charts in realtime.",
       "repo": "zvtvz/zvt",
       "repo_url": "https://github.com/zvtvz/zvt",
-      "stars": 4339,
+      "stars": 4346,
       "archived": false,
       "release": {
         "tagName": "v0.13.5",
@@ -4380,7 +3969,7 @@
       "description": "— zipline-compatible live trading library.",
       "repo": "alpacahq/pylivetrader",
       "repo_url": "https://github.com/alpacahq/pylivetrader",
-      "stars": 685,
+      "stars": 686,
       "archived": false,
       "release": {
         "tagName": "v0.7.1",
@@ -4466,7 +4055,7 @@
       "description": "— Historical single-asset backtesting with pandas-based statistics, technical indicators, and grid or SAMBO parameter optimization.",
       "repo": "lucidcog/openbacktesting",
       "repo_url": "https://github.com/lucidcog/openbacktesting",
-      "stars": 9,
+      "stars": 10,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -4498,14 +4087,14 @@
       "description": "— AI-powered stock analysis system with 13 specialized agents, automated trading via KIS API, supporting Korean & US markets.",
       "repo": "dragon1086/prism-insight",
       "repo_url": "https://github.com/dragon1086/prism-insight",
-      "stars": 814,
+      "stars": 817,
       "archived": false,
       "release": {
-        "tagName": "v2.25.0",
-        "publishedAt": "2026-10-23T16:12:31Z",
-        "createdAt": "2026-10-26T22:59:22Z",
+        "tagName": "v2.26.0",
+        "publishedAt": "2026-11-27T02:34:14Z",
+        "createdAt": "2026-11-27T02:34:09Z",
         "isPrerelease": false,
-        "url": "https://github.com/dragon1086/prism-insight/releases/tag/v2.25.0"
+        "url": "https://github.com/dragon1086/prism-insight/releases/tag/v2.26.0"
       },
       "status": "released"
     },
@@ -4568,7 +4157,7 @@
       "description": "— Backtest trading strategies in Python.",
       "repo": "kernc/backtesting.py",
       "repo_url": "https://github.com/kernc/backtesting.py",
-      "stars": 9281,
+      "stars": 9351,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -4584,7 +4173,7 @@
       "description": "— Portfolio analytics for quants, written in Python.",
       "repo": "ranaroussi/quantstats",
       "repo_url": "https://github.com/ranaroussi/quantstats",
-      "stars": 7906,
+      "stars": 7939,
       "archived": false,
       "release": {
         "tagName": "v0.0.86",
@@ -4609,11 +4198,11 @@
       "stars": 50,
       "archived": false,
       "release": {
-        "tagName": "v0.13.1",
-        "publishedAt": "2026-10-23T07:21:24Z",
-        "createdAt": "2026-10-23T07:16:16Z",
+        "tagName": "v0.13.2",
+        "publishedAt": "2026-12-01T19:22:19Z",
+        "createdAt": "2026-12-01T19:18:22Z",
         "isPrerelease": false,
-        "url": "https://github.com/Jebel-Quant/jquantstats/releases/tag/v0.13.1"
+        "url": "https://github.com/Jebel-Quant/jquantstats/releases/tag/v0.13.2"
       },
       "status": "released"
     },
@@ -4628,7 +4217,7 @@
       "description": "— Python-based framework for backtesting trading strategies & analyzing financial markets [GUI :neckbeard:.]",
       "repo": "constverum/Quantdom",
       "repo_url": "https://github.com/constverum/Quantdom",
-      "stars": 776,
+      "stars": 777,
       "archived": false,
       "release": {
         "tagName": "v0.1.1",
@@ -4650,14 +4239,14 @@
       "description": "— Free, open source crypto trading bot.",
       "repo": "freqtrade/freqtrade",
       "repo_url": "https://github.com/freqtrade/freqtrade",
-      "stars": 57169,
+      "stars": 57526,
       "archived": false,
       "release": {
-        "tagName": "2026.10",
-        "publishedAt": "2026-10-30T08:35:55Z",
-        "createdAt": "2026-10-30T08:35:25Z",
+        "tagName": "2026.11",
+        "publishedAt": "2026-11-30T18:34:08Z",
+        "createdAt": "2026-11-30T18:28:30Z",
         "isPrerelease": false,
-        "url": "https://github.com/freqtrade/freqtrade/releases/tag/2026.10"
+        "url": "https://github.com/freqtrade/freqtrade/releases/tag/2026.11"
       },
       "status": "released"
     },
@@ -4672,7 +4261,7 @@
       "description": "— Free `pandas` and `scikit-learn` resources for trading simulation, backtesting, and machine learning on financial data.",
       "repo": "chrisconlan/algorithmic-trading-with-python",
       "repo_url": "https://github.com/chrisconlan/algorithmic-trading-with-python",
-      "stars": 3531,
+      "stars": 3536,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -4711,7 +4300,7 @@
       "description": "— An AI-oriented Quantitative Investment Platform by Microsoft. Full ML pipeline of data processing, model training, back-testing; and covers the entire chain of quantitative investment: alpha seeking, risk modeling, portfolio optimization, and order execution.",
       "repo": "microsoft/qlib",
       "repo_url": "https://github.com/microsoft/qlib",
-      "stars": 50504,
+      "stars": 50821,
       "archived": false,
       "release": {
         "tagName": "v0.9.8",
@@ -4749,7 +4338,7 @@
       "description": "— Code and resources for Machine Learning for Algorithmic Trading.",
       "repo": "stefan-jansen/machine-learning-for-trading",
       "repo_url": "https://github.com/stefan-jansen/machine-learning-for-trading",
-      "stars": 21969,
+      "stars": 22220,
       "archived": false,
       "release": {
         "tagName": "v3.1.0-artifacts",
@@ -4793,7 +4382,7 @@
       "description": "— An advanced crypto trading bot written in Python.",
       "repo": "jesse-ai/jesse",
       "repo_url": "https://github.com/jesse-ai/jesse",
-      "stars": 8828,
+      "stars": 8862,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -4809,7 +4398,7 @@
       "description": "— A extendable, replaceable Python algorithmic backtest && trading framework supporting multiple securities.",
       "repo": "ricequant/rqalpha",
       "repo_url": "https://github.com/ricequant/rqalpha",
-      "stars": 6890,
+      "stars": 6914,
       "archived": false,
       "release": {
         "tagName": "release/6.5.0",
@@ -4831,7 +4420,7 @@
       "description": "— A Deep Reinforcement Learning Library for Automated Trading in Quantitative Finance. NeurIPS 2020.",
       "repo": "AI4Finance-Foundation/FinRL",
       "repo_url": "https://github.com/AI4Finance-Foundation/FinRL",
-      "stars": 17172,
+      "stars": 17240,
       "archived": false,
       "release": {
         "tagName": "v0.3.8",
@@ -4875,7 +4464,7 @@
       "description": "— Deep Learning based Python Library for Stock Market Prediction and Modelling.",
       "repo": "achillesrasquinha/bulbea",
       "repo_url": "https://github.com/achillesrasquinha/bulbea",
-      "stars": 2345,
+      "stars": 2348,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -4929,7 +4518,7 @@
       "description": "— Open source cryptocurrency trading bot for high frequency, arbitrage, TA and social trading with an advanced web interface.",
       "repo": "Drakkar-Software/OctoBot",
       "repo_url": "https://github.com/Drakkar-Software/OctoBot",
-      "stars": 6973,
+      "stars": 7014,
       "archived": false,
       "release": {
         "tagName": "3.0.0-beta3",
@@ -4951,7 +4540,7 @@
       "description": "— A library built with backtest portability and performance in mind for backtest trading strategies.",
       "repo": "jrmeier/fast-trade",
       "repo_url": "https://github.com/jrmeier/fast-trade",
-      "stars": 607,
+      "stars": 608,
       "archived": false,
       "release": {
         "tagName": "v3.0.0",
@@ -4995,7 +4584,7 @@
       "description": "— Gather data and trade equities, options, and ETFs via TDAmeritrade.",
       "repo": "alexgolec/tda-api",
       "repo_url": "https://github.com/alexgolec/tda-api",
-      "stars": 1323,
+      "stars": 1322,
       "archived": false,
       "release": {
         "tagName": "v1.6.0",
@@ -5041,14 +4630,14 @@
       "description": "— Find your trading edge, using a powerful toolkit for backtesting, algorithmic trading, and research.",
       "repo": "polakowo/vectorbt",
       "repo_url": "https://github.com/polakowo/vectorbt",
-      "stars": 9916,
+      "stars": 10025,
       "archived": false,
       "release": {
-        "tagName": "v1.2.1",
-        "publishedAt": "2026-11-11T18:06:12Z",
-        "createdAt": "2026-11-11T17:29:23Z",
+        "tagName": "v1.2.2",
+        "publishedAt": "2026-11-28T12:57:51Z",
+        "createdAt": "2026-11-28T12:55:13Z",
         "isPrerelease": false,
-        "url": "https://github.com/polakowo/vectorbt/releases/tag/v1.2.1"
+        "url": "https://github.com/polakowo/vectorbt/releases/tag/v1.2.2"
       },
       "status": "released"
     },
@@ -5064,7 +4653,7 @@
       "description": "— Lean Algorithmic Trading Engine by QuantConnect (Python, C#).",
       "repo": "QuantConnect/Lean",
       "repo_url": "https://github.com/QuantConnect/Lean",
-      "stars": 22658,
+      "stars": 22857,
       "archived": false,
       "release": {
         "tagName": "v2.4.0.1",
@@ -5086,7 +4675,7 @@
       "description": "— pysystemtrade is the open source version of Robert Carver's backtesting and trading engine that implements systems according to the framework outlined in his book \"Systematic Trading\", which is further developed on his blog.",
       "repo": "pst-group/pysystemtrade",
       "repo_url": "https://github.com/pst-group/pysystemtrade",
-      "stars": 3637,
+      "stars": 3677,
       "archived": false,
       "release": {
         "tagName": "1.8.3",
@@ -5152,7 +4741,7 @@
       "description": "— Algorithmic Trading with Machine Learning.",
       "repo": "edtechre/pybroker",
       "repo_url": "https://github.com/edtechre/pybroker",
-      "stars": 3726,
+      "stars": 3734,
       "archived": false,
       "release": {
         "tagName": "v2.0.3",
@@ -5207,7 +4796,7 @@
       "description": "— A high-frequency trading and market-making backtesting tool accounts for limit orders, queue positions, and latencies, utilizing full tick data for trades and order books.",
       "repo": "nkaz001/hftbacktest",
       "repo_url": "https://github.com/nkaz001/hftbacktest",
-      "stars": 5127,
+      "stars": 5181,
       "archived": false,
       "release": {
         "tagName": "rust-v0.9.4",
@@ -5262,7 +4851,7 @@
       "description": "— VeighNa is a Python-based open source quantitative trading system development framework.",
       "repo": "vnpy/vnpy",
       "repo_url": "https://github.com/vnpy/vnpy",
-      "stars": 46458,
+      "stars": 46616,
       "archived": false,
       "release": {
         "tagName": "4.5.0",
@@ -5284,7 +4873,7 @@
       "description": "— Automatically generating signals and trading based on machine learning and feature engineering.",
       "repo": "asavinov/intelligent-trading-bot",
       "repo_url": "https://github.com/asavinov/intelligent-trading-bot",
-      "stars": 1905,
+      "stars": 1908,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -5317,14 +4906,14 @@
       "description": "— A high-performance algorithmic trading platform and event-driven backtester.",
       "repo": "nautechsystems/nautilus_trader",
       "repo_url": "https://github.com/nautechsystems/nautilus_trader",
-      "stars": 31749,
+      "stars": 32022,
       "archived": false,
       "release": {
-        "tagName": "v2.0.0rc9",
-        "publishedAt": "2026-11-10T21:00:45Z",
-        "createdAt": "2026-11-10T17:37:45Z",
+        "tagName": "v2.0.0rc10",
+        "publishedAt": "2026-11-30T20:03:42Z",
+        "createdAt": "2026-11-30T13:56:28Z",
         "isPrerelease": true,
-        "url": "https://github.com/nautechsystems/nautilus_trader/releases/tag/v2.0.0rc9"
+        "url": "https://github.com/nautechsystems/nautilus_trader/releases/tag/v2.0.0rc10"
       },
       "status": "released"
     },
@@ -5364,11 +4953,11 @@
       "stars": 8,
       "archived": false,
       "release": {
-        "tagName": "v0.5.1",
-        "publishedAt": "2026-11-22T23:25:34Z",
-        "createdAt": "2026-11-22T23:24:39Z",
+        "tagName": "v0.5.2",
+        "publishedAt": "2026-11-24T19:09:04Z",
+        "createdAt": "2026-11-24T19:08:04Z",
         "isPrerelease": false,
-        "url": "https://github.com/bsdz/yabte/releases/tag/v0.5.1"
+        "url": "https://github.com/bsdz/yabte/releases/tag/v0.5.2"
       },
       "status": "released"
     },
@@ -5400,7 +4989,7 @@
       "description": "— A base on Python/C++ open source high-performance quant framework for faster analysis and backtesting, contains the complete trading system components for reuse and combination.",
       "repo": "fasiondog/hikyuu",
       "repo_url": "https://github.com/fasiondog/hikyuu",
-      "stars": 3734,
+      "stars": 3807,
       "archived": false,
       "release": {
         "tagName": "3.0.2",
@@ -5460,7 +5049,7 @@
       "description": "— Toolkit for quantitative trading analysis. It integrates an advanced market screener, a multi-strategy, multi-asset backtesting engine. Use with built-in GUI or through CLI.",
       "repo": "GuntharDeNiro/gunbot-quant",
       "repo_url": "https://github.com/GuntharDeNiro/gunbot-quant",
-      "stars": 59,
+      "stars": 60,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -5476,7 +5065,7 @@
       "description": "— An open‑source, broker‑agnostic Python library that lets you seamlessly deploy strategies from any major backtesting engine to live (or paper) trading with zero code changes and built‑in safety controls.",
       "repo": "StrateQueue/StrateQueue",
       "repo_url": "https://github.com/StrateQueue/StrateQueue",
-      "stars": 219,
+      "stars": 220,
       "archived": false,
       "release": {
         "tagName": "v0.5.1",
@@ -5568,7 +5157,7 @@
       "description": "— AI-powered trading edge discovery platform that validates trading ideas with event studies, statistical tests, and real market data. Web app, MCP server, CLI (`pip install varrd`), and Python SDK.",
       "repo": "varrdinc/varrd",
       "repo_url": "https://github.com/varrdinc/varrd",
-      "stars": 25,
+      "stars": 26,
       "archived": false,
       "release": {
         "tagName": "v0.4.3",
@@ -5742,7 +5331,7 @@
       "description": "— Integrated Quantitative Toolbox with Matlab.",
       "repo": "yutiansut/QUANTAXIS",
       "repo_url": "https://github.com/yutiansut/QUANTAXIS",
-      "stars": 11382,
+      "stars": 11414,
       "archived": false,
       "release": {
         "tagName": "latest",
@@ -5818,7 +5407,7 @@
       "description": "— Autonomous multi-agent quantitative hedge fund engine powered by LangGraph, Qlib Alpha158, and Google TimesFM.",
       "repo": "ramuza0113-sketch/lumina-ai-hedge-fund",
       "repo_url": "https://github.com/ramuza0113-sketch/lumina-ai-hedge-fund",
-      "stars": 25,
+      "stars": 28,
       "archived": false,
       "release": {
         "tagName": "v6.6.9",
@@ -5886,14 +5475,14 @@
       "description": "— A JavaScript / Python / PHP cryptocurrency trading API with support for more than 100 bitcoin/altcoin exchanges.",
       "repo": "ccxt/ccxt",
       "repo_url": "https://github.com/ccxt/ccxt",
-      "stars": 44960,
+      "stars": 45074,
       "archived": false,
       "release": {
-        "tagName": "v4.5.93",
-        "publishedAt": "2026-11-17T09:37:21Z",
-        "createdAt": "2026-11-17T09:37:14Z",
+        "tagName": "v4.5.95",
+        "publishedAt": "2026-11-30T14:23:03Z",
+        "createdAt": "2026-11-30T14:22:55Z",
         "isPrerelease": false,
-        "url": "https://github.com/ccxt/ccxt/releases/tag/v4.5.93"
+        "url": "https://github.com/ccxt/ccxt/releases/tag/v4.5.95"
       },
       "status": "released"
     },
@@ -5940,7 +5529,7 @@
       "description": "— Open Source composable, real time, market data and trade execution toolkit.",
       "repo": "fremantle-industries/tai",
       "repo_url": "https://github.com/fremantle-industries/tai",
-      "stars": 498,
+      "stars": 499,
       "archived": false,
       "release": {
         "tagName": "v0.0.75",
@@ -6023,7 +5612,7 @@
       "description": "— C++ 17 based framework/library (with sample applications) for testing options based automated trading ideas using DTN IQ real time data feed and Interactive Brokers (TWS API) for trade execution. Comes with built-in  calculation library.",
       "repo": "rburkholder/trade-frame",
       "repo_url": "https://github.com/rburkholder/trade-frame",
-      "stars": 685,
+      "stars": 686,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -6039,7 +5628,7 @@
       "description": "— A production-grade, lock-free, high-frequency trading matching engine achieving 150M+ orders/sec.",
       "repo": "PIYUSH-KUMAR1809/order-matching-engine",
       "repo_url": "https://github.com/PIYUSH-KUMAR1809/order-matching-engine",
-      "stars": 168,
+      "stars": 170,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -6055,7 +5644,7 @@
       "description": "— A C++ CTP trading framework, with very clear logic.",
       "repo": "pegasusTrader/PandoraTrader",
       "repo_url": "https://github.com/pegasusTrader/PandoraTrader",
-      "stars": 1492,
+      "stars": 1494,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -6088,7 +5677,7 @@
       "description": "— C++23 FIX protocol engine with zero-copy parsing and SIMD acceleration, 3x faster than QuickFIX.",
       "repo": "StratCraftsAI/NexusFix",
       "repo_url": "https://github.com/StratCraftsAI/NexusFix",
-      "stars": 106,
+      "stars": 107,
       "archived": false,
       "release": {
         "tagName": "v0.2.4",
@@ -6126,7 +5715,7 @@
       "description": "— Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
       "repo": "StockSharp/StockSharp",
       "repo_url": "https://github.com/StockSharp/StockSharp",
-      "stars": 11150,
+      "stars": 11195,
       "archived": false,
       "release": {
         "tagName": "5.0.0",
@@ -6170,7 +5759,7 @@
       "description": "— Open-source Rust framework for building event-driven live-trading & backtesting systems.",
       "repo": "barter-rs/barter-rs",
       "repo_url": "https://github.com/barter-rs/barter-rs",
-      "stars": 2378,
+      "stars": 2389,
       "archived": false,
       "release": {
         "tagName": "barter-macro-v0.2.1",
@@ -6192,14 +5781,14 @@
       "description": "— Simulated perpetual futures exchange to trade your strategy against.",
       "repo": "MathisWellmann/lfest-rs",
       "repo_url": "https://github.com/MathisWellmann/lfest-rs",
-      "stars": 83,
+      "stars": 84,
       "archived": false,
       "release": {
-        "tagName": "0.141.0",
-        "publishedAt": "2026-11-22T17:05:18Z",
-        "createdAt": "2026-11-22T15:24:21Z",
+        "tagName": "0.142.0",
+        "publishedAt": "2026-11-24T23:59:36Z",
+        "createdAt": "2026-11-24T23:59:00Z",
         "isPrerelease": false,
-        "url": "https://github.com/MathisWellmann/lfest-rs/releases/tag/0.141.0"
+        "url": "https://github.com/MathisWellmann/lfest-rs/releases/tag/0.142.0"
       },
       "status": "released"
     },
@@ -6293,14 +5882,14 @@
       "description": "— Generates simulated stock markets for testing trading strategies and AI agents, with a limit order book per company and an economy underneath, so orders fill against the book and move prices, and any run can be forked or replayed exactly.",
       "repo": "simoncoombes/tradefloor",
       "repo_url": "https://github.com/simoncoombes/tradefloor",
-      "stars": 2,
+      "stars": 4,
       "archived": false,
       "release": {
-        "tagName": "v0.11.0",
-        "publishedAt": "2026-11-03T12:22:41Z",
-        "createdAt": "2026-11-03T12:10:21Z",
+        "tagName": "v0.12.0",
+        "publishedAt": "2026-11-30T15:36:40Z",
+        "createdAt": "2026-11-30T15:16:01Z",
         "isPrerelease": false,
-        "url": "https://github.com/simoncoombes/tradefloor/releases/tag/v0.11.0"
+        "url": "https://github.com/simoncoombes/tradefloor/releases/tag/v0.12.0"
       },
       "status": "released"
     },
@@ -6320,11 +5909,11 @@
       "stars": 9,
       "archived": false,
       "release": {
-        "tagName": "v0.3.1",
-        "publishedAt": "2026-11-11T23:43:53Z",
-        "createdAt": "2026-11-11T23:42:28Z",
+        "tagName": "v0.4.0",
+        "publishedAt": "2026-11-29T21:08:03Z",
+        "createdAt": "2026-11-29T21:03:17Z",
         "isPrerelease": false,
-        "url": "https://github.com/nazmiefearmutcu/showMe/releases/tag/v0.3.1"
+        "url": "https://github.com/nazmiefearmutcu/showMe/releases/tag/v0.4.0"
       },
       "status": "released"
     },
@@ -6362,7 +5951,7 @@
       "description": "— Contamination-resistant A-share backtesting environment for LLM trading agents with point-in-time masking, entity/date anonymization, fingerprinted replay, and trajectory (SFT) export.",
       "repo": "HephaestLab/TraderHarness",
       "repo_url": "https://github.com/HephaestLab/TraderHarness",
-      "stars": 44,
+      "stars": 47,
       "archived": false,
       "release": {
         "tagName": "v1.1.0",
@@ -6383,9 +5972,9 @@
       "primary_url": "https://github.com/atilaahmettaner/tradingview-mcp",
       "repo_requested": "atilaahmettaner/tradingview-mcp",
       "description": "— MCP server that gives AI assistants screeners, multi-timeframe technical analysis and walk-forward backtests for stocks, crypto, forex and futures across global exchanges.",
-      "repo": "atilaahmettaner/tradingview-mcp",
-      "repo_url": "https://github.com/atilaahmettaner/tradingview-mcp",
-      "stars": 5328,
+      "repo": "atilaahmettaner/tradingmcp",
+      "repo_url": "https://github.com/atilaahmettaner/tradingmcp",
+      "stars": 5365,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -6401,7 +5990,7 @@
       "description": "— A reasoning & decision-trace visible Multi-agent LLM trading-research framework where bull/bear analysts debate each ticker and every decision cites the evidence it rests on.",
       "repo": "muye1202/VerumTrade",
       "repo_url": "https://github.com/muye1202/VerumTrade",
-      "stars": 34,
+      "stars": 35,
       "archived": false,
       "release": {
         "tagName": "v0.1.0",
@@ -6427,8 +6016,14 @@
       "repo_url": "https://github.com/psyb0t/mt5-httpapi",
       "stars": 31,
       "archived": false,
-      "release": null,
-      "status": "no-github-release"
+      "release": {
+        "tagName": "v4.36.4",
+        "publishedAt": "2026-12-01T16:44:13Z",
+        "createdAt": "2026-12-01T16:37:12Z",
+        "isPrerelease": false,
+        "url": "https://github.com/psyb0t/mt5-httpapi/releases/tag/v4.36.4"
+      },
+      "status": "released"
     },
     {
       "name": "ibkr-httpapi",
@@ -6466,7 +6061,7 @@
       "description": "— Self-hosted Telegram bot for Interactive Brokers that runs next to IB Gateway: position snapshots and P&L tracking, plus option orders from chat commands or webhook signals, each confirmed in Telegram before it is sent, with market-hours, duplicate-signal and position-limit checks on webhook signals.",
       "repo": "GeiserX/IBKR-Telegram",
       "repo_url": "https://github.com/GeiserX/IBKR-Telegram",
-      "stars": 6,
+      "stars": 5,
       "archived": false,
       "release": {
         "tagName": "v0.1.34",
@@ -6517,11 +6112,11 @@
       "stars": 36,
       "archived": false,
       "release": {
-        "tagName": "v1.6.0",
-        "publishedAt": "2026-10-23T07:17:22Z",
-        "createdAt": "2026-10-23T07:17:14Z",
+        "tagName": "v1.7.0",
+        "publishedAt": "2026-11-29T20:31:10Z",
+        "createdAt": "2026-11-29T20:31:08Z",
         "isPrerelease": false,
-        "url": "https://github.com/tbraman-dev/nt8-mcp/releases/tag/v1.6.0"
+        "url": "https://github.com/tbraman-dev/nt8-mcp/releases/tag/v1.7.0"
       },
       "status": "released"
     },
@@ -6601,14 +6196,14 @@
       "description": "— Python library for portfolio optimization built on top of scikit-learn. It provides a unified interface and sklearn compatible tools to build, tune and cross-validate portfolio models.",
       "repo": "skfolio/skfolio",
       "repo_url": "https://github.com/skfolio/skfolio",
-      "stars": 2668,
+      "stars": 2694,
       "archived": false,
       "release": {
-        "tagName": "v1.14.4",
-        "publishedAt": "2026-11-20T23:17:47Z",
-        "createdAt": "2026-11-20T23:17:39Z",
+        "tagName": "v1.15.10",
+        "publishedAt": "2026-12-02T18:31:15Z",
+        "createdAt": "2026-12-02T18:31:06Z",
         "isPrerelease": false,
-        "url": "https://github.com/skfolio/skfolio/releases/tag/v1.14.4"
+        "url": "https://github.com/skfolio/skfolio/releases/tag/v1.15.10"
       },
       "status": "released"
     },
@@ -6623,7 +6218,7 @@
       "description": "— Financial portfolio optimization in python, including classical efficient frontier and advanced methods.",
       "repo": "PyPortfolio/PyPortfolioOpt",
       "repo_url": "https://github.com/PyPortfolio/PyPortfolioOpt",
-      "stars": 6178,
+      "stars": 6202,
       "archived": false,
       "release": {
         "tagName": "v1.6.0",
@@ -6667,7 +6262,7 @@
       "description": "— Optimisation analytics for constructing and backtesting optimal multi-asset portfolios: covariance estimation, rolling optimisation, and performance reporting in one pipeline.",
       "repo": "ArturSepp/OptimalPortfolios",
       "repo_url": "https://github.com/ArturSepp/OptimalPortfolios",
-      "stars": 99,
+      "stars": 103,
       "archived": false,
       "release": {
         "tagName": "v8.0.0",
@@ -6689,7 +6284,7 @@
       "description": "— Eiten is an open source toolkit by Tradytics that implements various statistical and algorithmic investing strategies such as Eigen Portfolios, Minimum Variance Portfolios, Maximum Sharpe Ratio Portfolios, and Genetic Algorithms based Portfolios.",
       "repo": "tradytics/eiten",
       "repo_url": "https://github.com/tradytics/eiten",
-      "stars": 3330,
+      "stars": 3336,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -6727,7 +6322,7 @@
       "description": "— Implementations regarding \"Advances in Financial Machine Learning\" by Marcos Lopez de Prado. (Feature Engineering, Financial Data Structures, Meta-Labeling).",
       "repo": "hudson-and-thames/mlfinlab",
       "repo_url": "https://github.com/hudson-and-thames/mlfinlab",
-      "stars": 4973,
+      "stars": 4984,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -6784,11 +6379,11 @@
       "stars": 22,
       "archived": false,
       "release": {
-        "tagName": "v1.44.0",
-        "publishedAt": "2026-11-13T07:28:03Z",
-        "createdAt": "2026-11-12T22:56:02Z",
+        "tagName": "v1.44.1",
+        "publishedAt": "2026-11-26T12:56:30Z",
+        "createdAt": "2026-11-26T10:38:57Z",
         "isPrerelease": false,
-        "url": "https://github.com/auto-differentiation/QuantLibAAD-Py/releases/tag/v1.44.0"
+        "url": "https://github.com/auto-differentiation/QuantLibAAD-Py/releases/tag/v1.44.1"
       },
       "status": "released"
     },
@@ -6806,11 +6401,11 @@
       "stars": 22,
       "archived": false,
       "release": {
-        "tagName": "v2.2.0",
-        "publishedAt": "2026-11-12T21:29:09Z",
-        "createdAt": "2026-11-12T18:14:52Z",
+        "tagName": "v2.3.0",
+        "publishedAt": "2026-11-25T21:37:05Z",
+        "createdAt": "2026-11-25T21:11:38Z",
         "isPrerelease": false,
-        "url": "https://github.com/auto-differentiation/xad-py/releases/tag/v2.2.0"
+        "url": "https://github.com/auto-differentiation/xad-py/releases/tag/v2.3.0"
       },
       "status": "released"
     },
@@ -6825,7 +6420,7 @@
       "description": "— Portfolio and risk analytics in Python.",
       "repo": "quantopian/pyfolio",
       "repo_url": "https://github.com/quantopian/pyfolio",
-      "stars": 6440,
+      "stars": 6448,
       "archived": false,
       "release": {
         "tagName": "0.9.2",
@@ -6869,7 +6464,7 @@
       "description": "— Common financial risk and performance metrics.",
       "repo": "quantopian/empyrical",
       "repo_url": "https://github.com/quantopian/empyrical",
-      "stars": 1522,
+      "stars": 1526,
       "archived": false,
       "release": {
         "tagName": "0.5.5",
@@ -6891,7 +6486,7 @@
       "description": "— Computational tools for financial economics include: Gaussian Mixture model of leptokurtotic risk, adaptive Boltzmann portfolios.",
       "repo": "rsvp/fecon235",
       "repo_url": "https://github.com/rsvp/fecon235",
-      "stars": 1283,
+      "stars": 1284,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -6971,7 +6566,7 @@
       "description": "— Collection of algorithms for online portfolio selection.",
       "repo": "Marigold/universal-portfolios",
       "repo_url": "https://github.com/Marigold/universal-portfolios",
-      "stars": 870,
+      "stars": 869,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -6987,7 +6582,7 @@
       "description": "— A program for financial portfolio management, analysis and optimization.",
       "repo": "fmilthaler/FinQuant",
       "repo_url": "https://github.com/fmilthaler/FinQuant",
-      "stars": 1847,
+      "stars": 1850,
       "archived": false,
       "release": {
         "tagName": "v0.7.0",
@@ -7009,7 +6604,7 @@
       "description": "— Portfolio backtesting, optimization, and risk and performance analysis.",
       "repo": "santoshlite/EigenLedger",
       "repo_url": "https://github.com/santoshlite/EigenLedger",
-      "stars": 1086,
+      "stars": 1087,
       "archived": false,
       "release": {
         "tagName": "v2.1.6.0",
@@ -7053,7 +6648,7 @@
       "description": "— Portfolio Optimization and Quantitative Strategic Asset Allocation in Python.",
       "repo": "dcajasn/Riskfolio-Lib",
       "repo_url": "https://github.com/dcajasn/Riskfolio-Lib",
-      "stars": 4620,
+      "stars": 4639,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -7069,7 +6664,7 @@
       "description": "— Common financial risk and performance metrics.  fork.",
       "repo": "stefan-jansen/empyrical-reloaded",
       "repo_url": "https://github.com/stefan-jansen/empyrical-reloaded",
-      "stars": 134,
+      "stars": 137,
       "archived": false,
       "release": {
         "tagName": "0.7.3",
@@ -7091,14 +6686,14 @@
       "description": "— Portfolio and risk analytics in Python.  fork.",
       "repo": "stefan-jansen/pyfolio-reloaded",
       "repo_url": "https://github.com/stefan-jansen/pyfolio-reloaded",
-      "stars": 625,
+      "stars": 630,
       "archived": false,
       "release": {
-        "tagName": "0.10.2",
-        "publishedAt": "2026-11-02T15:11:29Z",
-        "createdAt": "2026-11-02T14:16:16Z",
+        "tagName": "0.10.3",
+        "publishedAt": "2026-12-02T20:22:49Z",
+        "createdAt": "2026-12-02T20:18:55Z",
         "isPrerelease": false,
-        "url": "https://github.com/stefan-jansen/pyfolio-reloaded/releases/tag/0.10.2"
+        "url": "https://github.com/stefan-jansen/pyfolio-reloaded/releases/tag/0.10.3"
       },
       "status": "released"
     },
@@ -7135,7 +6730,7 @@
       "description": "— Conditional Value-at-Risk (CVaR) portfolio optimization and Entropy Pooling views / stress-testing in Python.",
       "repo": "fortitudo-tech/fortitudo.tech",
       "repo_url": "https://github.com/fortitudo-tech/fortitudo.tech",
-      "stars": 315,
+      "stars": 316,
       "archived": false,
       "release": {
         "tagName": "v1.2.5",
@@ -7234,7 +6829,7 @@
       "description": "— Analysing equity portfolios.",
       "repo": "dgerlanc/portfolio",
       "repo_url": "https://github.com/dgerlanc/portfolio",
-      "stars": 17,
+      "stars": 18,
       "archived": false,
       "release": {
         "tagName": "0.5-2",
@@ -7276,8 +6871,8 @@
       "primary_url": "https://github.com/Stochastly/stochastly-calculators",
       "repo_requested": "Stochastly/stochastly-calculators",
       "description": "— Tested implementations of the probabilistic and deflated Sharpe ratios, minimum track record length, probability of backtest overfitting (CSCV) and a seeded prop-firm challenge simulator, each folder giving the formula and its source paper.",
-      "repo": "Causal64/stochastly-calculators",
-      "repo_url": "https://github.com/Causal64/stochastly-calculators",
+      "repo": "Stochastly/stochastly-calculators",
+      "repo_url": "https://github.com/Stochastly/stochastly-calculators",
       "stars": 0,
       "archived": false,
       "release": null,
@@ -7414,14 +7009,14 @@
       "description": "— Wealth management software to keep track of financial assets like stocks, ETFs or cryptocurrencies and make solid, data-driven investment decisions.",
       "repo": "ghostfolio/ghostfolio",
       "repo_url": "https://github.com/ghostfolio/ghostfolio",
-      "stars": 9762,
+      "stars": 9818,
       "archived": false,
       "release": {
-        "tagName": "3.100.0",
-        "publishedAt": "2026-11-15T03:42:16Z",
-        "createdAt": "2026-11-15T03:39:42Z",
+        "tagName": "3.102.0",
+        "publishedAt": "2026-12-02T16:32:12Z",
+        "createdAt": "2026-12-02T16:30:08Z",
         "isPrerelease": false,
-        "url": "https://github.com/ghostfolio/ghostfolio/releases/tag/3.100.0"
+        "url": "https://github.com/ghostfolio/ghostfolio/releases/tag/3.102.0"
       },
       "status": "released"
     },
@@ -7475,7 +7070,7 @@
       "description": "— Open-source algorithm that scores two US-listed companies against each other on 8 fundamentals computed directly from SEC EDGAR XBRL data (10-K/10-Q); live comparison tool at duelstocks.com.",
       "repo": "duelstocks/duel-algorithm",
       "repo_url": "https://github.com/duelstocks/duel-algorithm",
-      "stars": 3,
+      "stars": 4,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -7535,7 +7130,7 @@
       "description": "— AI skills for quantitative factor research: discover, evaluate, mine, backtest, and monitor factors through any AI coding assistant. Supports A-share, HK, and US markets.",
       "repo": "VernonOY/alpha-skills",
       "repo_url": "https://github.com/VernonOY/alpha-skills",
-      "stars": 126,
+      "stars": 127,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -7551,7 +7146,7 @@
       "description": "— Performance analysis of predictive alpha factors.",
       "repo": "quantopian/alphalens",
       "repo_url": "https://github.com/quantopian/alphalens",
-      "stars": 4522,
+      "stars": 4536,
       "archived": false,
       "release": {
         "tagName": "v0.4.0",
@@ -7573,7 +7168,7 @@
       "description": "— Performance analysis of predictive (alpha) stock factors.",
       "repo": "stefan-jansen/alphalens-reloaded",
       "repo_url": "https://github.com/stefan-jansen/alphalens-reloaded",
-      "stars": 694,
+      "stars": 701,
       "archived": false,
       "release": {
         "tagName": "0.5.1",
@@ -7596,7 +7191,7 @@
       "description": "— Engine-agnostic quantitative research validation for detecting leakage, overfitting, fragile results, unrealistic costs, and missing point-in-time evidence.",
       "repo": "eyenoticeall/Lacuna",
       "repo_url": "https://github.com/eyenoticeall/Lacuna",
-      "stars": 3,
+      "stars": 4,
       "archived": false,
       "release": {
         "tagName": "v0.14.3",
@@ -7618,7 +7213,7 @@
       "description": "— GPU-accelerated Factors analysis library and Backtester.",
       "repo": "Heerozh/spectre",
       "repo_url": "https://github.com/Heerozh/spectre",
-      "stars": 962,
+      "stars": 972,
       "archived": false,
       "release": {
         "tagName": "v0.4-beta",
@@ -7640,7 +7235,7 @@
       "description": "— PyTorch research stack for multi-factor analysis, bias correction, portfolio optimization, and reproducible backtesting.",
       "repo": "initial-d/ml-quant-trading",
       "repo_url": "https://github.com/initial-d/ml-quant-trading",
-      "stars": 112,
+      "stars": 116,
       "archived": false,
       "release": {
         "tagName": "v0.4.1",
@@ -7662,7 +7257,7 @@
       "description": "— Agent-driven A-share factor research engine with 8 MCP tools covering hypothesis design, backtesting, scoring, and anti-overfit detection.",
       "repo": "Miasyster/QuantGPT",
       "repo_url": "https://github.com/Miasyster/QuantGPT",
-      "stars": 519,
+      "stars": 526,
       "archived": false,
       "release": {
         "tagName": "v2.9.0",
@@ -7772,7 +7367,7 @@
       "description": "— The FactorAnalytics package contains fitting and analysis methods for the three main types of factor models used in conjunction with portfolio construction, optimization and risk management, namely fundamental factor models, time series factor models and statistical factor models.",
       "repo": "braverock/FactorAnalytics",
       "repo_url": "https://github.com/braverock/FactorAnalytics",
-      "stars": 84,
+      "stars": 85,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -7896,7 +7491,7 @@
       "description": "— ARCH models in Python.",
       "repo": "bashtage/arch",
       "repo_url": "https://github.com/bashtage/arch",
-      "stars": 1694,
+      "stars": 1708,
       "archived": false,
       "release": {
         "tagName": "v9.0.0",
@@ -7918,7 +7513,7 @@
       "description": "— Python module that allows users to explore data, estimate statistical models, and perform statistical tests.",
       "repo": "statsmodels/statsmodels",
       "repo_url": "https://github.com/statsmodels/statsmodels",
-      "stars": 11763,
+      "stars": 11783,
       "archived": false,
       "release": {
         "tagName": "v0.15.0",
@@ -7956,7 +7551,7 @@
       "description": "— Automatic extraction of relevant features from time series.",
       "repo": "blue-yonder/tsfresh",
       "repo_url": "https://github.com/blue-yonder/tsfresh",
-      "stars": 9495,
+      "stars": 9496,
       "archived": false,
       "release": {
         "tagName": "v0.21.2",
@@ -7978,7 +7573,7 @@
       "description": "— Tool for producing high quality forecasts for time series data that has multiple seasonality with linear or non-linear growth.",
       "repo": "meta/prophet",
       "repo_url": "https://github.com/meta/prophet",
-      "stars": 20495,
+      "stars": 20530,
       "archived": false,
       "release": {
         "tagName": "v1.5.0",
@@ -8044,7 +7639,7 @@
       "description": "— vProbabilistic time series modeling in Python.",
       "repo": "awslabs/gluonts",
       "repo_url": "https://github.com/awslabs/gluonts",
-      "stars": 5263,
+      "stars": 5268,
       "archived": false,
       "release": {
         "tagName": "v0.17.0",
@@ -8082,7 +7677,7 @@
       "description": "— Time-series machine learning at scale. Built with Polars for embarrassingly parallel feature extraction and forecasts on panel data.",
       "repo": "functime-org/functime",
       "repo_url": "https://github.com/functime-org/functime",
-      "stars": 1194,
+      "stars": 1195,
       "archived": false,
       "release": {
         "tagName": "v1.0.0",
@@ -8235,7 +7830,7 @@
       "description": "— Bringing financial analysis to the tidyverse.",
       "repo": "business-science/tidyquant",
       "repo_url": "https://github.com/business-science/tidyquant",
-      "stars": 920,
+      "stars": 921,
       "archived": false,
       "release": {
         "tagName": "1.0.12",
@@ -8321,11 +7916,11 @@
       "stars": 0,
       "archived": false,
       "release": {
-        "tagName": "v0.4.3",
-        "publishedAt": "2026-10-18T00:05:39Z",
-        "createdAt": "2026-10-18T00:04:03Z",
+        "tagName": "v0.4.4",
+        "publishedAt": "2026-11-23T19:11:15Z",
+        "createdAt": "2026-11-23T17:36:49Z",
         "isPrerelease": false,
-        "url": "https://github.com/beepboop2025/noisefloor/releases/tag/v0.4.3"
+        "url": "https://github.com/beepboop2025/noisefloor/releases/tag/v0.4.4"
       },
       "status": "released"
     },
@@ -8400,14 +7995,14 @@
       "description": "— Deterministic offline PineScript v6 → C++ backtest runtime, validated trade-for-trade against TradingView (245/246 strict, 0 engine bugs). Runs locally via Docker and is drivable by AI agents through a bundled MCP server.",
       "repo": "pineforge-4pass/pineforge-engine",
       "repo_url": "https://github.com/pineforge-4pass/pineforge-engine",
-      "stars": 215,
+      "stars": 219,
       "archived": false,
       "release": {
-        "tagName": "v1.14.0",
-        "publishedAt": "2026-11-20T10:19:58Z",
-        "createdAt": "2026-11-20T10:19:54Z",
+        "tagName": "v1.15.0",
+        "publishedAt": "2026-12-02T21:40:24Z",
+        "createdAt": "2026-12-02T21:40:18Z",
         "isPrerelease": false,
-        "url": "https://github.com/pineforge-4pass/pineforge-engine/releases/tag/v1.14.0"
+        "url": "https://github.com/pineforge-4pass/pineforge-engine/releases/tag/v1.15.0"
       },
       "status": "released"
     },
@@ -8424,7 +8019,7 @@
       "description": "— Sourced, dated dataset of prop-trading-firm daily-loss and max-drawdown rules (static and trailing, lock levels, reset times) for 9 firms and 13 programs, with a zero-dependency JS/Python drawdown calculator.",
       "repo": "kburrus64-max/prop-firm-rules",
       "repo_url": "https://github.com/kburrus64-max/prop-firm-rules",
-      "stars": 2,
+      "stars": 3,
       "archived": false,
       "release": {
         "tagName": "v0.1.0",
@@ -8445,12 +8040,12 @@
       "primary_url": "https://github.com/holaclea/dividend-data-toolkit",
       "repo_requested": "holaclea/dividend-data-toolkit",
       "description": "— Dated SCHD payment and holdings snapshots with source URLs, data dictionaries, and Python tools for split-aware dividend windows and ETF company-exposure checks.",
-      "repo": "holaclea/dividend-data-toolkit",
-      "repo_url": "https://github.com/holaclea/dividend-data-toolkit",
-      "stars": 1,
-      "archived": false,
+      "repo": null,
+      "repo_url": null,
+      "stars": null,
+      "archived": null,
       "release": null,
-      "status": "no-github-release"
+      "status": "repo-unresolved"
     },
     {
       "name": "Market Brief",
@@ -8490,8 +8085,14 @@
       "repo_url": "https://github.com/eduair94/cambio-uruguay",
       "stars": 9,
       "archived": false,
-      "release": null,
-      "status": "no-github-release"
+      "release": {
+        "tagName": "chatgpt-plugin-demo",
+        "publishedAt": "2026-12-02T00:12:13Z",
+        "createdAt": "2026-12-01T23:54:53Z",
+        "isPrerelease": true,
+        "url": "https://github.com/eduair94/cambio-uruguay/releases/tag/chatgpt-plugin-demo"
+      },
+      "status": "released"
     },
     {
       "name": "canli-pit-lake",
@@ -8588,7 +8189,7 @@
       "description": "— statistical analysis of Binance BTC/USDT orderbook: OBI, CVD, spread.",
       "repo": "mznowhere/btc-orderbook-research",
       "repo_url": "https://github.com/mznowhere/btc-orderbook-research",
-      "stars": 9,
+      "stars": 10,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -8626,7 +8227,7 @@
       "description": "— Open-source financial data platform with extensible provider integrations, a Python interface, a command-line interface, and a local REST API.",
       "repo": "openbq-org/OpenBB",
       "repo_url": "https://github.com/openbq-org/OpenBB",
-      "stars": 75650,
+      "stars": 76023,
       "archived": false,
       "release": {
         "tagName": "ODP",
@@ -8648,7 +8249,7 @@
       "description": "— Advance Data Based A.I Terminal for all Types of Financial Asset Research.",
       "repo": "Fincept-Corporation/FinceptTerminal",
       "repo_url": "https://github.com/Fincept-Corporation/FinceptTerminal",
-      "stars": 34087,
+      "stars": 34491,
       "archived": false,
       "release": {
         "tagName": "v4.5.3",
@@ -8671,14 +8272,14 @@
       "description": "— Open-source finance terminal for quotes, charts, news, filings and portfolios, as a terminal UI, desktop app and web app.",
       "repo": "gloom-sh/gloomberb",
       "repo_url": "https://github.com/gloom-sh/gloomberb",
-      "stars": 2788,
+      "stars": 2888,
       "archived": false,
       "release": {
-        "tagName": "v0.20.21-nightly.20261122.48.gcca39b0",
-        "publishedAt": "2026-11-22T13:12:46Z",
-        "createdAt": "2026-11-22T10:40:33Z",
+        "tagName": "v0.20.27-nightly.20261203.60.gbefdfba",
+        "publishedAt": "2026-12-03T04:37:51Z",
+        "createdAt": "2026-12-03T03:18:33Z",
         "isPrerelease": true,
-        "url": "https://github.com/gloom-sh/gloomberb/releases/tag/v0.20.21-nightly.20261122.48.gcca39b0"
+        "url": "https://github.com/gloom-sh/gloomberb/releases/tag/v0.20.27-nightly.20261203.60.gbefdfba"
       },
       "status": "released"
     },
@@ -8693,7 +8294,7 @@
       "description": "— Yahoo! Finance market data downloader (+faster Pandas Datareader).",
       "repo": "ranaroussi/yfinance",
       "repo_url": "https://github.com/ranaroussi/yfinance",
-      "stars": 25983,
+      "stars": 26080,
       "archived": false,
       "release": {
         "tagName": "1.8.0",
@@ -8820,7 +8421,7 @@
       "description": "— Open benchmark harnesses for blockchain RPC latency, perpetual-market execution costs and funding, bridge quotes, and oracle price deviations.",
       "repo": "ChainBench/OpenChainBench",
       "repo_url": "https://github.com/ChainBench/OpenChainBench",
-      "stars": 11,
+      "stars": 12,
       "archived": false,
       "release": {
         "tagName": "v1.0.1-dataset",
@@ -8842,7 +8443,7 @@
       "description": "— An open-source alternative to Yahoo Finance's market data APIs with higher reliability.",
       "repo": "defeat-beta/defeatbeta-api",
       "repo_url": "https://github.com/defeat-beta/defeatbeta-api",
-      "stars": 805,
+      "stars": 815,
       "archived": false,
       "release": {
         "tagName": "release-0.0.63",
@@ -8886,7 +8487,7 @@
       "description": "— Unified package for collecting OHLC prices from Binance, Bybit, Coinbase, OKX, Kraken, KuCoin, and Bitget (spot & futures) into a DataFrame, with flexible timestamp inputs and a wide range of intervals.",
       "repo": "eslazarev/pricehub",
       "repo_url": "https://github.com/eslazarev/pricehub",
-      "stars": 44,
+      "stars": 43,
       "archived": false,
       "release": {
         "tagName": "0.0.13",
@@ -8924,7 +8525,7 @@
       "description": "— Python library to download market data via Bloomberg, Quandl, Yahoo etc.",
       "repo": "cuemacro/findatapy",
       "repo_url": "https://github.com/cuemacro/findatapy",
-      "stars": 2151,
+      "stars": 2153,
       "archived": false,
       "release": {
         "tagName": "v.0.1.42",
@@ -9044,7 +8645,7 @@
       "description": "— High level API for access to and analysis of financial data.",
       "repo": "davidastephens/pandas-finance",
       "repo_url": "https://github.com/davidastephens/pandas-finance",
-      "stars": 161,
+      "stars": 162,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -9098,7 +8699,7 @@
       "description": "— Download historical and live stock data from NSE (National Stock Exchange of India), BSE, and RBI.",
       "repo": "jugaad-py/jugaad-data",
       "repo_url": "https://github.com/jugaad-py/jugaad-data",
-      "stars": 601,
+      "stars": 603,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -9114,7 +8715,7 @@
       "description": "— Python library for extracting real-time data from National Stock Exchange (India).",
       "repo": "vsjha18/nsetools",
       "repo_url": "https://github.com/vsjha18/nsetools",
-      "stars": 910,
+      "stars": 912,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -9130,7 +8731,7 @@
       "description": "— Real time stock and option data.",
       "repo": "mcdallas/wallstreet",
       "repo_url": "https://github.com/mcdallas/wallstreet",
-      "stars": 1724,
+      "stars": 1725,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -9224,14 +8825,14 @@
       "description": "— Self-hosted financial data API for European and US markets: prices per listing, cross-checked fundamentals from 18 sources, DCF valuation and Fama/French factors in your own PostgreSQL.",
       "repo": "fonrex/fonrex",
       "repo_url": "https://github.com/fonrex/fonrex",
-      "stars": 81,
+      "stars": 66,
       "archived": false,
       "release": {
-        "tagName": "v2.17.1",
-        "publishedAt": "2026-11-21T12:16:41Z",
-        "createdAt": "2026-11-21T12:16:30Z",
+        "tagName": "v2.22.1",
+        "publishedAt": "2026-12-03T18:28:38Z",
+        "createdAt": "2026-12-03T18:28:22Z",
         "isPrerelease": false,
-        "url": "https://github.com/fonrex/fonrex/releases/tag/v2.17.1"
+        "url": "https://github.com/fonrex/fonrex/releases/tag/v2.22.1"
       },
       "status": "released"
     },
@@ -9310,7 +8911,7 @@
       "description": "— Historical chart pattern similarity search API. 24M+ pre-computed embeddings across 15K+ symbols and 10 years of data using pgvector. Returns forward returns, regime analysis, and pattern detection. Also available as MCP server.",
       "repo": "grahammccain/chart-library-mcp",
       "repo_url": "https://github.com/grahammccain/chart-library-mcp",
-      "stars": 23,
+      "stars": 24,
       "archived": false,
       "release": {
         "tagName": "v6.3.3",
@@ -9452,14 +9053,14 @@
       "description": "— Money-market and dollar-funding research with public-source collectors, historical observations, separate release and retrieval clocks, and explicit coverage gaps.",
       "repo": "beepboop2025/seiche",
       "repo_url": "https://github.com/beepboop2025/seiche",
-      "stars": 2,
+      "stars": 3,
       "archived": false,
       "release": {
-        "tagName": "v0.16.14",
-        "publishedAt": "2026-11-18T05:32:48Z",
-        "createdAt": "2026-11-18T00:46:20Z",
+        "tagName": "v0.16.19",
+        "publishedAt": "2026-12-02T19:33:07Z",
+        "createdAt": "2026-12-02T18:44:06Z",
         "isPrerelease": false,
-        "url": "https://github.com/beepboop2025/seiche/releases/tag/v0.16.14"
+        "url": "https://github.com/beepboop2025/seiche/releases/tag/v0.16.19"
       },
       "status": "released"
     },
@@ -9477,11 +9078,11 @@
       "stars": 20,
       "archived": false,
       "release": {
-        "tagName": "v0.9.0",
-        "publishedAt": "2026-08-23T08:50:11Z",
-        "createdAt": "2026-08-23T08:50:03Z",
+        "tagName": "v0.9.1",
+        "publishedAt": "2026-11-29T08:41:58Z",
+        "createdAt": "2026-11-29T08:41:43Z",
         "isPrerelease": false,
-        "url": "https://github.com/ajtgjmdjp/edinet-mcp/releases/tag/v0.9.0"
+        "url": "https://github.com/ajtgjmdjp/edinet-mcp/releases/tag/v0.9.1"
       },
       "status": "released"
     },
@@ -9499,11 +9100,11 @@
       "stars": 10,
       "archived": false,
       "release": {
-        "tagName": "v0.2.6",
-        "publishedAt": "2026-08-23T08:23:52Z",
-        "createdAt": "2026-08-23T08:23:49Z",
+        "tagName": "v0.2.7",
+        "publishedAt": "2026-11-29T08:41:59Z",
+        "createdAt": "2026-11-29T08:41:47Z",
         "isPrerelease": false,
-        "url": "https://github.com/ajtgjmdjp/estat-mcp/releases/tag/v0.2.6"
+        "url": "https://github.com/ajtgjmdjp/estat-mcp/releases/tag/v0.2.7"
       },
       "status": "released"
     },
@@ -9518,7 +9119,7 @@
       "description": "— Access Japanese timely disclosures (TDNet) via MCP. Retrieve earnings, dividends, forecasts, buybacks, and other filings for 4,000+ listed companies. No API key required.",
       "repo": "ajtgjmdjp/tdnet-disclosure-mcp",
       "repo_url": "https://github.com/ajtgjmdjp/tdnet-disclosure-mcp",
-      "stars": 6,
+      "stars": 7,
       "archived": false,
       "release": {
         "tagName": "v0.2.1",
@@ -9638,7 +9239,7 @@
       "description": "— Bloomberg Desktop API data (prices, implied volatilities, fundamentals) as pandas DataFrames via blpapi.",
       "repo": "ArturSepp/BloombergFetch",
       "repo_url": "https://github.com/ArturSepp/BloombergFetch",
-      "stars": 20,
+      "stars": 21,
       "archived": false,
       "release": {
         "tagName": "v3.2.2",
@@ -9698,14 +9299,14 @@
       "description": "— AkShare is an elegant and simple financial data interface library for Python, built for human beings! <https://akshare.readthedocs.io>.",
       "repo": "akfamily/akshare",
       "repo_url": "https://github.com/akfamily/akshare",
-      "stars": 23439,
+      "stars": 23575,
       "archived": false,
       "release": {
-        "tagName": "v1.20.65",
-        "publishedAt": "2026-11-15T13:27:33Z",
-        "createdAt": "2026-11-15T10:26:45Z",
+        "tagName": "v1.20.73",
+        "publishedAt": "2026-12-01T17:23:00Z",
+        "createdAt": "2026-12-01T17:02:00Z",
         "isPrerelease": false,
-        "url": "https://github.com/akfamily/akshare/releases/tag/v1.20.65"
+        "url": "https://github.com/akfamily/akshare/releases/tag/v1.20.73"
       },
       "status": "released"
     },
@@ -9722,14 +9323,14 @@
       "description": "— Self-hosted China A-share data lake that keeps 55 datasets (prices, financials, capital flows, corporate events, futures and options) in local Parquet with incremental updates, point-in-time queries, delisted-stock retention, DuckDB SQL and a read-only MCP server.",
       "repo": "rootSunc/CNEquity",
       "repo_url": "https://github.com/rootSunc/CNEquity",
-      "stars": 1074,
+      "stars": 1125,
       "archived": false,
       "release": {
-        "tagName": "v0.24.0",
-        "publishedAt": "2026-11-13T21:15:39Z",
-        "createdAt": "2026-11-13T21:03:46Z",
+        "tagName": "v0.26.0",
+        "publishedAt": "2026-11-30T15:49:40Z",
+        "createdAt": "2026-11-30T15:01:19Z",
         "isPrerelease": false,
-        "url": "https://github.com/rootSunc/CNEquity/releases/tag/v0.24.0"
+        "url": "https://github.com/rootSunc/CNEquity/releases/tag/v0.26.0"
       },
       "status": "released"
     },
@@ -9744,7 +9345,7 @@
       "description": "— Python interface for retrieving data through unofficial Yahoo Finance API.",
       "repo": "dpguthrie/yahooquery",
       "repo_url": "https://github.com/dpguthrie/yahooquery",
-      "stars": 921,
+      "stars": 922,
       "archived": false,
       "release": {
         "tagName": "v2.4.1",
@@ -9766,7 +9367,7 @@
       "description": "— Financial Data Extraction from Investing.com with Python! <https://investpy.readthedocs.io/>.",
       "repo": "alvarobartt/investpy",
       "repo_url": "https://github.com/alvarobartt/investpy",
-      "stars": 1867,
+      "stars": 1872,
       "archived": false,
       "release": {
         "tagName": "1.0.8",
@@ -9788,7 +9389,7 @@
       "description": "— Unofficial Yahoo Finance WebSocket quote streaming with database sinks, per-symbol diagnostics, and a Docker Compose Grafana dashboard.",
       "repo": "yahoofinancelive/yliveticker",
       "repo_url": "https://github.com/yahoofinancelive/yliveticker",
-      "stars": 175,
+      "stars": 176,
       "archived": false,
       "release": {
         "tagName": "v0.5.5",
@@ -9826,7 +9427,7 @@
       "description": "— A python wrapper for Alpha Vantage API for financial data.",
       "repo": "RomelTorres/alpha_vantage",
       "repo_url": "https://github.com/RomelTorres/alpha_vantage",
-      "stars": 4942,
+      "stars": 4943,
       "archived": false,
       "release": {
         "tagName": "v3.0.0",
@@ -9849,14 +9450,14 @@
       "description": "— Terminal stock dashboard with keyless quotes, candlestick charts and portfolio tracking, plus optional news and SEC filing views powered by the AlphAI API.",
       "repo": "makeev/alphai-tui",
       "repo_url": "https://github.com/makeev/alphai-tui",
-      "stars": 98,
+      "stars": 103,
       "archived": false,
       "release": {
-        "tagName": "v0.44.0",
-        "publishedAt": "2026-11-22T07:47:58Z",
-        "createdAt": "2026-11-22T07:39:47Z",
+        "tagName": "v0.45.1",
+        "publishedAt": "2026-11-26T10:11:44Z",
+        "createdAt": "2026-11-26T10:04:03Z",
         "isPrerelease": false,
-        "url": "https://github.com/makeev/alphai-tui/releases/tag/v0.44.0"
+        "url": "https://github.com/makeev/alphai-tui/releases/tag/v0.45.1"
       },
       "status": "released"
     },
@@ -9874,11 +9475,11 @@
       "stars": 3,
       "archived": false,
       "release": {
-        "tagName": "v1.18.0",
-        "publishedAt": "2026-11-15T22:02:22Z",
-        "createdAt": "2026-11-15T22:02:08Z",
+        "tagName": "v1.19.0",
+        "publishedAt": "2026-11-29T22:12:54Z",
+        "createdAt": "2026-11-29T22:12:51Z",
         "isPrerelease": false,
-        "url": "https://github.com/OilpriceAPI/python-sdk/releases/tag/v1.18.0"
+        "url": "https://github.com/OilpriceAPI/python-sdk/releases/tag/v1.19.0"
       },
       "status": "released"
     },
@@ -9893,7 +9494,7 @@
       "description": "— Open Source Financial data reader for U.S, Korean, Japanese, Chinese, Vietnamese Stocks.",
       "repo": "FinanceData/FinanceDataReader",
       "repo_url": "https://github.com/FinanceData/FinanceDataReader",
-      "stars": 1579,
+      "stars": 1583,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -9925,14 +9526,14 @@
       "description": "— Python interface to Brazilian Central Bank web services.",
       "repo": "wilsonfreitas/python-bcb",
       "repo_url": "https://github.com/wilsonfreitas/python-bcb",
-      "stars": 131,
+      "stars": 130,
       "archived": false,
       "release": {
-        "tagName": "v0.4.2",
-        "publishedAt": "2026-11-23T00:55:34Z",
-        "createdAt": "2026-11-23T00:47:35Z",
+        "tagName": "v0.5.0",
+        "publishedAt": "2026-11-28T13:41:44Z",
+        "createdAt": "2026-11-28T13:38:19Z",
         "isPrerelease": false,
-        "url": "https://github.com/wilsonfreitas/python-bcb/releases/tag/v0.4.2"
+        "url": "https://github.com/wilsonfreitas/python-bcb/releases/tag/v0.5.0"
       },
       "status": "released"
     },
@@ -9972,11 +9573,11 @@
       "stars": 6,
       "archived": false,
       "release": {
-        "tagName": "v2026.11.2",
-        "publishedAt": "2026-11-21T13:04:43Z",
-        "createdAt": "2026-11-21T13:04:33Z",
+        "tagName": "v2026.11.3",
+        "publishedAt": "2026-11-23T11:43:29Z",
+        "createdAt": "2026-11-23T11:33:40Z",
         "isPrerelease": false,
-        "url": "https://github.com/Fazel94/yfinance-ir/releases/tag/v2026.11.2"
+        "url": "https://github.com/Fazel94/yfinance-ir/releases/tag/v2026.11.3"
       },
       "status": "released"
     },
@@ -10016,11 +9617,11 @@
       "stars": 151,
       "archived": false,
       "release": {
-        "tagName": "5.1.2",
-        "publishedAt": "2026-11-22T16:58:54Z",
-        "createdAt": "2026-11-22T16:50:54Z",
+        "tagName": "5.1.3",
+        "publishedAt": "2026-11-25T20:07:01Z",
+        "createdAt": "2026-11-25T20:06:16Z",
         "isPrerelease": false,
-        "url": "https://github.com/tardis-dev/tardis-python/releases/tag/5.1.2"
+        "url": "https://github.com/tardis-dev/tardis-python/releases/tag/5.1.3"
       },
       "status": "released"
     },
@@ -10127,7 +9728,7 @@
       "description": "— finagg is a Python package that provides implementations of popular and free financial APIs, tools for aggregating historical data from those APIs into SQL databases, and tools for transforming aggregated data into features useful for analysis and AI/ML.",
       "repo": "theOGognf/finagg",
       "repo_url": "https://github.com/theOGognf/finagg",
-      "stars": 551,
+      "stars": 553,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -10143,7 +9744,7 @@
       "description": "— This is a database of 300.000+ symbols containing Equities, ETFs, Funds, Indices, Currencies, Cryptocurrencies and Money Markets.",
       "repo": "JerBouma/FinanceDatabase",
       "repo_url": "https://github.com/JerBouma/FinanceDatabase",
-      "stars": 9652,
+      "stars": 9699,
       "archived": false,
       "release": {
         "tagName": "2.5.2",
@@ -10165,14 +9766,14 @@
       "description": "— Toolkit with 200+ financial metrics including 80+ financial ratios, 30+ technical indicators, 20+ risk and performance metrics and 50+ macro indicators which pulls from Financial Modeling Prep, Yahoo Finance, OECD, GMBD and more.",
       "repo": "JerBouma/FinanceToolkit",
       "repo_url": "https://github.com/JerBouma/FinanceToolkit",
-      "stars": 5557,
+      "stars": 5588,
       "archived": false,
       "release": {
-        "tagName": "v2.3.5",
-        "publishedAt": "2026-11-22T00:18:28Z",
-        "createdAt": "2026-11-22T00:16:34Z",
+        "tagName": "v2.4.1",
+        "publishedAt": "2026-11-29T22:19:47Z",
+        "createdAt": "2026-11-29T22:17:29Z",
         "isPrerelease": false,
-        "url": "https://github.com/JerBouma/FinanceToolkit/releases/tag/v2.3.5"
+        "url": "https://github.com/JerBouma/FinanceToolkit/releases/tag/v2.4.1"
       },
       "status": "released"
     },
@@ -10187,7 +9788,7 @@
       "description": "— download price data for decentralised exchanges and lending protocols (DeFi).",
       "repo": "tradingstrategy-ai/trading-strategy",
       "repo_url": "https://github.com/tradingstrategy-ai/trading-strategy",
-      "stars": 382,
+      "stars": 383,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -10203,7 +9804,7 @@
       "description": "— A package to work with SEC data. Incorporates datamule endpoints.",
       "repo": "john-friedman/datamule-python",
       "repo_url": "https://github.com/john-friedman/datamule-python",
-      "stars": 560,
+      "stars": 561,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -10279,14 +9880,14 @@
       "description": "— AI-native SEC EDGAR library with XBRL financials, clean text extraction, 17+ typed forms, and pandas DataFrames.",
       "repo": "dgunning/edgartools",
       "repo_url": "https://github.com/dgunning/edgartools",
-      "stars": 2870,
+      "stars": 2903,
       "archived": false,
       "release": {
-        "tagName": "v6.3.0",
-        "publishedAt": "2026-11-17T22:36:16Z",
-        "createdAt": "2026-11-17T22:31:53Z",
+        "tagName": "v6.5.0",
+        "publishedAt": "2026-11-30T01:36:09Z",
+        "createdAt": "2026-11-30T01:34:03Z",
         "isPrerelease": false,
-        "url": "https://github.com/dgunning/edgartools/releases/tag/v6.3.0"
+        "url": "https://github.com/dgunning/edgartools/releases/tag/v6.5.0"
       },
       "status": "released"
     },
@@ -10320,8 +9921,14 @@
       "repo_url": "https://github.com/Metricshour/edgar-geo-revenue",
       "stars": 1,
       "archived": false,
-      "release": null,
-      "status": "no-github-release"
+      "release": {
+        "tagName": "v0.1.3",
+        "publishedAt": "2026-12-02T09:35:01Z",
+        "createdAt": "2026-12-02T09:34:58Z",
+        "isPrerelease": false,
+        "url": "https://github.com/Metricshour/edgar-geo-revenue/releases/tag/v0.1.3"
+      },
+      "status": "released"
     },
     {
       "name": "filingrail-mcp",
@@ -10497,7 +10104,7 @@
       "description": "— Downloads and aggregates data for Brazilian government issued bonds directly from the website of Tesouro Direto.",
       "repo": "msperlin/GetTDData",
       "repo_url": "https://github.com/msperlin/GetTDData",
-      "stars": 30,
+      "stars": 28,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -10529,10 +10136,16 @@
       "description": "— R interface to Brazilian Central Bank web services.",
       "repo": "wilsonfreitas/rbcb",
       "repo_url": "https://github.com/wilsonfreitas/rbcb",
-      "stars": 101,
+      "stars": 100,
       "archived": false,
-      "release": null,
-      "status": "no-github-release"
+      "release": {
+        "tagName": "v0.2.0",
+        "publishedAt": "2026-11-29T01:23:33Z",
+        "createdAt": "2026-11-29T13:10:01Z",
+        "isPrerelease": false,
+        "url": "https://github.com/wilsonfreitas/rbcb/releases/tag/v0.2.0"
+      },
+      "status": "released"
     },
     {
       "name": "rb3",
@@ -10545,7 +10158,7 @@
       "description": "— A bunch of downloaders and parsers for data delivered from B3.",
       "repo": "ropensci/rb3",
       "repo_url": "https://github.com/ropensci/rb3",
-      "stars": 109,
+      "stars": 108,
       "archived": false,
       "release": {
         "tagName": "v0.0.12",
@@ -10589,7 +10202,7 @@
       "description": "— Tidy Finance helper functions to download financial data and process the raw data into a structured Format (tidy data), including.",
       "repo": "tidy-finance/r-tidyfinance",
       "repo_url": "https://github.com/tidy-finance/r-tidyfinance",
-      "stars": 27,
+      "stars": 28,
       "archived": false,
       "release": {
         "tagName": "v1.0.0",
@@ -10633,7 +10246,7 @@
       "description": "— A Julia library for cryptocurrency exchange APIs.",
       "repo": "bhftbootcamp/CryptoExchangeAPIs.jl",
       "repo_url": "https://github.com/bhftbootcamp/CryptoExchangeAPIs.jl",
-      "stars": 30,
+      "stars": 31,
       "archived": false,
       "release": {
         "tagName": "v0.34.5",
@@ -10731,7 +10344,7 @@
       "description": "— A rust library for financial data analysis.",
       "repo": "sigmafieldlabs/finalytics",
       "repo_url": "https://github.com/sigmafieldlabs/finalytics",
-      "stars": 78,
+      "stars": 79,
       "archived": false,
       "release": {
         "tagName": "v1.0.0",
@@ -10810,7 +10423,7 @@
       "description": "— NinjaTrader 8 .ncd tick and minute history files to Parquet without NinjaTrader running; row-exact against NinjaTrader's own export, incremental re-runs.",
       "repo": "tbraman-dev/ninjatrader-to-parquet",
       "repo_url": "https://github.com/tbraman-dev/ninjatrader-to-parquet",
-      "stars": 11,
+      "stars": 12,
       "archived": false,
       "release": {
         "tagName": "v1.1.0",
@@ -10833,7 +10446,7 @@
       "description": "— The CCXT for prediction markets. A unified API for trading on Polymarket, Kalshi, and more.",
       "repo": "pmxt-dev/pmxt",
       "repo_url": "https://github.com/pmxt-dev/pmxt",
-      "stars": 2218,
+      "stars": 2231,
       "archived": false,
       "release": {
         "tagName": "v2.54.0f",
@@ -10887,7 +10500,7 @@
       "description": "— Open-source market-making strategy that placed #2 in Paradigm's prediction market challenge, with full strategy evolution and analysis.",
       "repo": "octavi42/prediction-market-maker",
       "repo_url": "https://github.com/octavi42/prediction-market-maker",
-      "stars": 36,
+      "stars": 37,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -10904,7 +10517,7 @@
       "description": "— Trading engine and MCP server for prediction markets with fee-aware no-arbitrage checks across related event contracts, statistical arbitrage, and live or paper execution on Kalshi, Polymarket, and Solana.",
       "repo": "YichengYang-Ethan/oracle3-prediction-market-agent",
       "repo_url": "https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent",
-      "stars": 571,
+      "stars": 574,
       "archived": false,
       "release": {
         "tagName": "v1.3.0",
@@ -10927,14 +10540,14 @@
       "description": "— Tick-level Polymarket order book history with replay and a backtesting engine simulating queue priority, latency, and slippage.",
       "repo": "marketlenstrade/marketlens-python",
       "repo_url": "https://github.com/marketlenstrade/marketlens-python",
-      "stars": 32,
+      "stars": 34,
       "archived": false,
       "release": {
-        "tagName": "v1.8.12",
-        "publishedAt": "2026-10-21T20:51:01Z",
-        "createdAt": "2026-10-21T20:50:57Z",
+        "tagName": "v1.8.14",
+        "publishedAt": "2026-11-26T17:39:51Z",
+        "createdAt": "2026-11-26T17:39:48Z",
         "isPrerelease": false,
-        "url": "https://github.com/marketlenstrade/marketlens-python/releases/tag/v1.8.12"
+        "url": "https://github.com/marketlenstrade/marketlens-python/releases/tag/v1.8.14"
       },
       "status": "released"
     },
@@ -10990,14 +10603,14 @@
       "description": "— Real-time tennis scores, serving and break-point state, and model win probabilities for pricing tennis event markets, plus H2H, rankings and a 1968-2022 point-by-point archive; free tier.",
       "repo": "livetennisapi/livetennisapi-mcp",
       "repo_url": "https://github.com/livetennisapi/livetennisapi-mcp",
-      "stars": 126,
+      "stars": 125,
       "archived": false,
       "release": {
-        "tagName": "v1.6.5",
-        "publishedAt": "2026-10-28T04:31:09Z",
-        "createdAt": "2026-10-28T04:30:52Z",
+        "tagName": "v1.7.0",
+        "publishedAt": "2026-11-29T19:14:27Z",
+        "createdAt": "2026-11-29T19:13:36Z",
         "isPrerelease": false,
-        "url": "https://github.com/livetennisapi/livetennisapi-mcp/releases/tag/v1.6.5"
+        "url": "https://github.com/livetennisapi/livetennisapi-mcp/releases/tag/v1.7.0"
       },
       "status": "released"
     },
@@ -11013,7 +10626,7 @@
       "description": "— Market-making and arbitrage bot for Polymarket sports and esports markets, pricing from de-vigged sportsbook odds.",
       "repo": "kachence/polymm",
       "repo_url": "https://github.com/kachence/polymm",
-      "stars": 124,
+      "stars": 128,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -11069,7 +10682,7 @@
       "description": "— High-frequency trading and market-making backtesting for Polymarket, written in Rust, with queue position, latency and maker/taker fee models applied to tick-level L2 order book and trade data.",
       "repo": "mileswangs/pm-hftbacktest",
       "repo_url": "https://github.com/mileswangs/pm-hftbacktest",
-      "stars": 131,
+      "stars": 133,
       "archived": false,
       "release": {
         "tagName": "v1.0.13",
@@ -11091,14 +10704,14 @@
       "description": "— Stock Exchange Trading Calendars.",
       "repo": "gerrymanoim/exchange_calendars",
       "repo_url": "https://github.com/gerrymanoim/exchange_calendars",
-      "stars": 689,
+      "stars": 698,
       "archived": false,
       "release": {
-        "tagName": "4.13.3",
-        "publishedAt": "2026-11-14T15:25:07Z",
-        "createdAt": "2026-11-14T15:05:28Z",
+        "tagName": "4.13.4",
+        "publishedAt": "2026-11-29T18:11:31Z",
+        "createdAt": "2026-11-29T11:39:42Z",
         "isPrerelease": false,
-        "url": "https://github.com/gerrymanoim/exchange_calendars/releases/tag/4.13.3"
+        "url": "https://github.com/gerrymanoim/exchange_calendars/releases/tag/4.13.4"
       },
       "status": "released"
     },
@@ -11113,7 +10726,7 @@
       "description": "— Business days calculations and utilities.",
       "repo": "wilsonfreitas/python-bizdays",
       "repo_url": "https://github.com/wilsonfreitas/python-bizdays",
-      "stars": 96,
+      "stars": 95,
       "archived": false,
       "release": {
         "tagName": "v2.0.0",
@@ -11135,14 +10748,14 @@
       "description": "— Exchange calendars to use with pandas for trading applications.",
       "repo": "rsheftel/pandas_market_calendars",
       "repo_url": "https://github.com/rsheftel/pandas_market_calendars",
-      "stars": 1010,
+      "stars": 1015,
       "archived": false,
       "release": {
-        "tagName": "v5.6.1",
-        "publishedAt": "2026-11-14T03:04:31Z",
-        "createdAt": "2026-11-14T02:59:35Z",
+        "tagName": "v5.7.0",
+        "publishedAt": "2026-11-26T00:14:05Z",
+        "createdAt": "2026-11-26T00:06:54Z",
         "isPrerelease": false,
-        "url": "https://github.com/rsheftel/pandas_market_calendars/releases/tag/v5.6.1"
+        "url": "https://github.com/rsheftel/pandas_market_calendars/releases/tag/v5.7.0"
       },
       "status": "released"
     },
@@ -11173,14 +10786,14 @@
       "description": "— Business days calculations and utilities.",
       "repo": "wilsonfreitas/R-bizdays",
       "repo_url": "https://github.com/wilsonfreitas/R-bizdays",
-      "stars": 59,
+      "stars": 58,
       "archived": false,
       "release": {
-        "tagName": "v1.0.15",
-        "publishedAt": "2024-01-14T08:59:28Z",
-        "createdAt": "2023-12-29T12:13:16Z",
+        "tagName": "v1.0.19",
+        "publishedAt": "2026-11-29T21:49:40Z",
+        "createdAt": "2026-11-29T21:20:25Z",
         "isPrerelease": false,
-        "url": "https://github.com/wilsonfreitas/R-bizdays/releases/tag/v1.0.15"
+        "url": "https://github.com/wilsonfreitas/R-bizdays/releases/tag/v1.0.19"
       },
       "status": "released"
     },
@@ -11261,7 +10874,7 @@
       "description": "— Visualizer for pandas dataframes and xarray datasets.",
       "repo": "man-group/dtale",
       "repo_url": "https://github.com/man-group/dtale",
-      "stars": 5263,
+      "stars": 5266,
       "archived": false,
       "release": {
         "tagName": "v3.22.0",
@@ -11283,7 +10896,7 @@
       "description": "— matplotlib utilities for the visualization, and visual analysis, of financial data.",
       "repo": "matplotlib/mplfinance",
       "repo_url": "https://github.com/matplotlib/mplfinance",
-      "stars": 4472,
+      "stars": 4480,
       "archived": false,
       "release": {
         "tagName": "v0.12.10b0",
@@ -11305,7 +10918,7 @@
       "description": "— Performant and effortless finance plotting for Python.",
       "repo": "highfestiva/finplot",
       "repo_url": "https://github.com/highfestiva/finplot",
-      "stars": 1188,
+      "stars": 1187,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -11321,7 +10934,7 @@
       "description": "— Finviz analysis python library.",
       "repo": "lit26/finvizfinance",
       "repo_url": "https://github.com/lit26/finvizfinance",
-      "stars": 1790,
+      "stars": 1802,
       "archived": false,
       "release": {
         "tagName": "v1.7.1",
@@ -11344,14 +10957,14 @@
       "description": "— Open-source crypto order-flow terminal with footprint charts, historical L2 liquidity heatmaps, volume bubbles, CVD, and BTC/ETH/SOL options GEX analytics.",
       "repo": "Niketion/flowdepth",
       "repo_url": "https://github.com/Niketion/flowdepth",
-      "stars": 30,
+      "stars": 34,
       "archived": false,
       "release": {
-        "tagName": "develop-b536743",
-        "publishedAt": "2026-11-22T18:24:24Z",
-        "createdAt": "2026-11-22T18:07:30Z",
+        "tagName": "develop-c50e56d",
+        "publishedAt": "2026-11-24T19:15:34Z",
+        "createdAt": "2026-11-24T19:04:57Z",
         "isPrerelease": true,
-        "url": "https://github.com/Niketion/flowdepth/releases/tag/develop-b536743"
+        "url": "https://github.com/Niketion/flowdepth/releases/tag/develop-c50e56d"
       },
       "status": "released"
     },
@@ -11366,7 +10979,7 @@
       "description": "— Analysis and interactive charting using  and bqplot.",
       "repo": "maread99/market_analy",
       "repo_url": "https://github.com/maread99/market_analy",
-      "stars": 80,
+      "stars": 81,
       "archived": false,
       "release": {
         "tagName": "0.8.1",
@@ -11433,7 +11046,7 @@
       "description": "— Browser charting app for crypto, stocks and forex with indicators, a scripting language with strategy backtests, alerts, bar replay and an MCP server for AI agents.",
       "repo": "Kernel-Hunter/kandle",
       "repo_url": "https://github.com/Kernel-Hunter/kandle",
-      "stars": 10,
+      "stars": 19,
       "archived": false,
       "release": {
         "tagName": "v0.11.0",
@@ -11509,14 +11122,14 @@
       "description": "— Financial charting library for the web, drawn with Canvas 2D or WebGL: 18 chart types, 111 indicators, drawing tools, live exchange feeds, orders on the chart, replay and backtesting.",
       "repo": "bonguynvan/tradecanvas",
       "repo_url": "https://github.com/bonguynvan/tradecanvas",
-      "stars": 94,
+      "stars": 116,
       "archived": false,
       "release": {
-        "tagName": "v2.17.0",
-        "publishedAt": "2026-11-22T07:41:53Z",
-        "createdAt": "2026-11-22T07:15:29Z",
+        "tagName": "v3.6.0",
+        "publishedAt": "2026-12-02T12:38:27Z",
+        "createdAt": "2026-12-02T12:07:07Z",
         "isPrerelease": false,
-        "url": "https://github.com/bonguynvan/tradecanvas/releases/tag/v2.17.0"
+        "url": "https://github.com/bonguynvan/tradecanvas/releases/tag/v3.6.0"
       },
       "status": "released"
     },
@@ -11553,14 +11166,14 @@
       "description": "— Make Excel fly with Python.",
       "repo": "xlwings/xlwings",
       "repo_url": "https://github.com/xlwings/xlwings",
-      "stars": 3433,
+      "stars": 3436,
       "archived": false,
       "release": {
-        "tagName": "0.37.12",
-        "publishedAt": "2026-11-20T10:57:16Z",
-        "createdAt": "2026-11-20T10:56:44Z",
+        "tagName": "0.37.16",
+        "publishedAt": "2026-12-02T11:03:55Z",
+        "createdAt": "2026-12-02T10:53:49Z",
         "isPrerelease": false,
-        "url": "https://github.com/xlwings/xlwings/releases/tag/0.37.12"
+        "url": "https://github.com/xlwings/xlwings/releases/tag/0.37.16"
       },
       "status": "released"
     },
@@ -11607,7 +11220,7 @@
       "description": "— Write files in the Excel 2007+ XLSX file format.",
       "repo": "jmcnamara/XlsxWriter",
       "repo_url": "https://github.com/jmcnamara/XlsxWriter",
-      "stars": 3997,
+      "stars": 3999,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -11678,7 +11291,7 @@
       "description": "— Agent-native quantitative research harness with plugin-based tasks for data processing, factor analysis, model training, and backtesting, traceable artifacts, and CLI and web interfaces.",
       "repo": "FlowLLM-AI/AxonX",
       "repo_url": "https://github.com/FlowLLM-AI/AxonX",
-      "stars": 5,
+      "stars": 7,
       "archived": false,
       "release": {
         "tagName": "v0.3.1",
@@ -11725,14 +11338,14 @@
       "description": "— Multi-agent financial research framework combining fundamental, technical, news, and sentiment analysis with structured investment debates and risk assessment.",
       "repo": "TauricResearch/TradingAgents",
       "repo_url": "https://github.com/TauricResearch/TradingAgents",
-      "stars": 123514,
+      "stars": 124604,
       "archived": false,
       "release": {
-        "tagName": "v0.7.1",
-        "publishedAt": "2026-10-27T08:43:04Z",
-        "createdAt": "2026-10-27T08:38:40Z",
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-11-25T07:48:13Z",
+        "createdAt": "2026-11-25T06:36:19Z",
         "isPrerelease": false,
-        "url": "https://github.com/TauricResearch/TradingAgents/releases/tag/v0.7.1"
+        "url": "https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.1"
       },
       "status": "released"
     },
@@ -11772,14 +11385,14 @@
       "description": "— Local-first quantitative research and backtesting platform with data synchronization, multi-asset screening, factor analysis, portfolio optimization, risk analysis, and optional LLM-assisted news analysis.",
       "repo": "yeh2017/QFO-Quant-Platform",
       "repo_url": "https://github.com/yeh2017/QFO-Quant-Platform",
-      "stars": 20,
+      "stars": 21,
       "archived": false,
       "release": {
-        "tagName": "v1.0.5",
-        "publishedAt": "2026-11-13T14:13:47Z",
-        "createdAt": "2026-11-13T14:12:47Z",
+        "tagName": "v1.0.6",
+        "publishedAt": "2026-11-27T13:32:03Z",
+        "createdAt": "2026-11-27T13:31:10Z",
         "isPrerelease": false,
-        "url": "https://github.com/yeh2017/QFO-Quant-Platform/releases/tag/v1.0.5"
+        "url": "https://github.com/yeh2017/QFO-Quant-Platform/releases/tag/v1.0.6"
       },
       "status": "released"
     },
@@ -11795,7 +11408,7 @@
       "description": "— Agent-native quantitative research toolkit for DeepSeek Harness: 46 tools across data, alpha, ML, risk, execution and ecosystem domains, with an end-to-end research pipeline.",
       "repo": "pengpengyi92/dsh-quant",
       "repo_url": "https://github.com/pengpengyi92/dsh-quant",
-      "stars": 75,
+      "stars": 79,
       "archived": false,
       "release": {
         "tagName": "v0.92.0",
@@ -11819,14 +11432,14 @@
       "description": "— Local-first AI research workbench for China A-shares: unified market overview, theme radar, limit-up ladder and sentiment-cycle analysis, AI stock reports, portfolio inspection, and agent-based collection of post-market commentary with evidence tracing.",
       "repo": "jundizhou/easy-stock",
       "repo_url": "https://github.com/jundizhou/easy-stock",
-      "stars": 2033,
+      "stars": 2122,
       "archived": false,
       "release": {
-        "tagName": "v1.8.0",
-        "publishedAt": "2026-11-22T16:34:13Z",
-        "createdAt": "2026-11-22T15:51:09Z",
+        "tagName": "v1.8.2",
+        "publishedAt": "2026-11-30T06:41:53Z",
+        "createdAt": "2026-11-30T05:56:37Z",
         "isPrerelease": false,
-        "url": "https://github.com/jundizhou/easy-stock/releases/tag/v1.8.0"
+        "url": "https://github.com/jundizhou/easy-stock/releases/tag/v1.8.2"
       },
       "status": "released"
     },
@@ -11841,7 +11454,7 @@
       "description": "— A dockerized Jupyter quant research environment with preloaded tools for quant analysis, statsmodels, pymc, arch, py_vollib, zipline-reloaded, PyPortfolioOpt, etc.",
       "repo": "quantbelt/jupyter-quant",
       "repo_url": "https://github.com/quantbelt/jupyter-quant",
-      "stars": 248,
+      "stars": 247,
       "archived": false,
       "release": {
         "tagName": "v2611.1",
@@ -11865,14 +11478,14 @@
       "description": "— Local research workbench that a coding agent drives from one sentence: dated US large-cap research positions bounded by each date's information cutoff, SEC-filing evidence review, and an investment committee that changes no numbers.",
       "repo": "xinglin-li/alphalattice",
       "repo_url": "https://github.com/xinglin-li/alphalattice",
-      "stars": 4,
+      "stars": 5,
       "archived": false,
       "release": {
-        "tagName": "v0.2.8",
-        "publishedAt": "2026-11-22T04:49:17Z",
-        "createdAt": "2026-11-22T04:47:12Z",
+        "tagName": "v0.2.10",
+        "publishedAt": "2026-12-03T02:27:44Z",
+        "createdAt": "2026-12-03T02:26:36Z",
         "isPrerelease": false,
-        "url": "https://github.com/xinglin-li/alphalattice/releases/tag/v0.2.8"
+        "url": "https://github.com/xinglin-li/alphalattice/releases/tag/v0.2.10"
       },
       "status": "released"
     },
@@ -11891,11 +11504,11 @@
       "stars": 26,
       "archived": false,
       "release": {
-        "tagName": "v1.1.0",
-        "publishedAt": "2026-09-25T16:38:46Z",
-        "createdAt": "2026-09-25T16:37:08Z",
+        "tagName": "v1.2.0",
+        "publishedAt": "2026-12-03T15:03:11Z",
+        "createdAt": "2026-12-03T15:01:07Z",
         "isPrerelease": false,
-        "url": "https://github.com/myc0576/SmartMoney-Cub/releases/tag/v1.1.0"
+        "url": "https://github.com/myc0576/SmartMoney-Cub/releases/tag/v1.2.0"
       },
       "status": "released"
     },
@@ -11910,7 +11523,7 @@
       "description": "— Runtime for MATLAB-syntax array math with automatic CPU/GPU execution and fused kernels for quantitative simulations.",
       "repo": "runmat-org/runmat",
       "repo_url": "https://github.com/runmat-org/runmat",
-      "stars": 278,
+      "stars": 280,
       "archived": false,
       "release": {
         "tagName": "v0.7.2",
@@ -11936,7 +11549,7 @@
       "description": "— Technical analysis library implemented natively in each language: 200+ functions, including candlestick patterns, with batch and streaming APIs.",
       "repo": "TA-Lib/ta-lib",
       "repo_url": "https://github.com/TA-Lib/ta-lib",
-      "stars": 1742,
+      "stars": 1756,
       "archived": false,
       "release": {
         "tagName": "v0.8.3",
@@ -11959,7 +11572,7 @@
       "description": "— Open-source framework for crypto quant trading, funding rate arbitrage and ultra-low-latency market making.",
       "repo": "godzilla-foundation/godzilla-community",
       "repo_url": "https://github.com/godzilla-foundation/godzilla-community",
-      "stars": 392,
+      "stars": 398,
       "archived": false,
       "release": {
         "tagName": "v2.1.40",
@@ -11983,7 +11596,7 @@
       "description": "— Open-source transpiler and runtime that executes Pine Script logic in Node.js and the browser with 1:1 syntax compatibility, for running indicators and strategies on your own infrastructure.",
       "repo": "LuxAlgo/PineTS",
       "repo_url": "https://github.com/LuxAlgo/PineTS",
-      "stars": 968,
+      "stars": 1006,
       "archived": false,
       "release": {
         "tagName": "v0.14.0",
@@ -12006,7 +11619,7 @@
       "description": "— Collection of 1990s research papers on derivatives pricing, volatility modeling, hedging, and model risk.",
       "repo": "s0ap/gs-quantitative-strategies-research-notes",
       "repo_url": "https://github.com/s0ap/gs-quantitative-strategies-research-notes",
-      "stars": 458,
+      "stars": 460,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -12079,7 +11692,7 @@
       "description": "— Code examples for Robert Carver's .",
       "repo": "robcarver17/systematictradingexamples",
       "repo_url": "https://github.com/robcarver17/systematictradingexamples",
-      "stars": 493,
+      "stars": 496,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -12146,7 +11759,7 @@
       "description": "— Open-source backtesting simulator with a 25-minute Assumption Clinic worksheet that teaches students to inspect backtest assumptions using published failed cases.",
       "repo": "DresdenGman/EPSILON-trading-simulator",
       "repo_url": "https://github.com/DresdenGman/EPSILON-trading-simulator",
-      "stars": 245,
+      "stars": 343,
       "archived": false,
       "release": {
         "tagName": "v2.1.0",
@@ -12225,11 +11838,11 @@
       "stars": 41,
       "archived": false,
       "release": {
-        "tagName": "v0.14.3",
-        "publishedAt": "2026-11-16T14:02:35Z",
-        "createdAt": "2026-11-16T14:02:06Z",
+        "tagName": "v0.14.4",
+        "publishedAt": "2026-11-23T10:27:04Z",
+        "createdAt": "2026-11-23T10:10:13Z",
         "isPrerelease": false,
-        "url": "https://github.com/coinpaprika/dexpaprika-sdk-python/releases/tag/v0.14.3"
+        "url": "https://github.com/coinpaprika/dexpaprika-sdk-python/releases/tag/v0.14.4"
       },
       "status": "released"
     },
@@ -12279,7 +11892,7 @@
       "description": "— Search, social, commerce, and news-sentiment data for alternative-data research, with a permanent free tier of 100 requests/month, 90 days of history, and top-10 trend boards delayed 24 hours.",
       "repo": "trendsmcp-ai/Trends-MCP",
       "repo_url": "https://github.com/trendsmcp-ai/Trends-MCP",
-      "stars": 49,
+      "stars": 51,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -12311,7 +11924,7 @@
       "description": "— Agent-verification platform with EdgeProof backtest diagnostics using Deflated Sharpe, permutation tests, and out-of-sample decay, offering five free checks per day without signup or payment information.",
       "repo": "trustless-ai/agent-contracts-examples",
       "repo_url": "https://github.com/trustless-ai/agent-contracts-examples",
-      "stars": 0,
+      "stars": 5,
       "archived": false,
       "release": null,
       "status": "no-github-release"
@@ -12602,11 +12215,11 @@
       "stars": 3,
       "archived": false,
       "release": {
-        "tagName": "2.4.0",
-        "publishedAt": "2026-05-26T15:48:17Z",
-        "createdAt": "2026-05-26T15:42:57Z",
+        "tagName": "2.4.2",
+        "publishedAt": "2026-12-01T19:38:57Z",
+        "createdAt": "2026-12-01T19:38:55Z",
         "isPrerelease": false,
-        "url": "https://github.com/jubeiargh/finlight-client-py/releases/tag/2.4.0"
+        "url": "https://github.com/jubeiargh/finlight-client-py/releases/tag/2.4.2"
       },
       "status": "released"
     },
@@ -12699,7 +12312,7 @@
       "description": "— Public earnings-call transcripts and an earnings calendar readable without an account, with paid API access for programmatic transcripts, audio and slide decks.",
       "repo": "EarningsCall/earningscall-python",
       "repo_url": "https://github.com/EarningsCall/earningscall-python",
-      "stars": 36,
+      "stars": 37,
       "archived": false,
       "release": {
         "tagName": "v3.2.0",
@@ -12743,14 +12356,14 @@
       "description": "— Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card.",
       "repo": "londonstrategicedge/lse-data",
       "repo_url": "https://github.com/londonstrategicedge/lse-data",
-      "stars": 355,
+      "stars": 360,
       "archived": false,
       "release": {
-        "tagName": "3.0.1",
-        "publishedAt": "2026-11-14T18:26:38Z",
-        "createdAt": "2026-11-14T18:26:33Z",
+        "tagName": "3.0.2",
+        "publishedAt": "2026-11-26T06:09:28Z",
+        "createdAt": "2026-11-26T06:09:22Z",
         "isPrerelease": false,
-        "url": "https://github.com/londonstrategicedge/lse-data/releases/tag/3.0.1"
+        "url": "https://github.com/londonstrategicedge/lse-data/releases/tag/3.0.2"
       },
       "status": "released"
     },
@@ -12789,7 +12402,7 @@
       "description": "— Deprecated Zipline Pipeline extension retained as an early reference for pipeline-based live trading.",
       "repo": "alpacahq/pipeline-live",
       "repo_url": "https://github.com/alpacahq/pipeline-live",
-      "stars": 206,
+      "stars": 207,
       "archived": false,
       "release": {
         "tagName": "v0.2.0",
@@ -12829,7 +12442,7 @@
       "description": "— Archived Excel writer retained for studying legacy BIFF/XLS workbook encoding used in spreadsheet-based financial workflows.",
       "repo": "python-excel/xlwt",
       "repo_url": "https://github.com/python-excel/xlwt",
-      "stars": 1043,
+      "stars": 1042,
       "archived": true,
       "release": null,
       "status": "no-github-release"
@@ -12846,7 +12459,7 @@
       "description": "— Archived  retained for studying TongDaXin binary market-data protocols and local quotation-file formats.",
       "repo": "rainx/pytdx",
       "repo_url": "https://github.com/rainx/pytdx",
-      "stars": 1553,
+      "stars": 1552,
       "archived": true,
       "release": null,
       "status": "no-github-release"
@@ -12931,7 +12544,7 @@
       "description": "— Archived trading framework retained as a reference for virtual-broker order simulation and backtesting.",
       "repo": "kieran-mackle/AutoTrader",
       "repo_url": "https://github.com/kieran-mackle/AutoTrader",
-      "stars": 1277,
+      "stars": 1279,
       "archived": true,
       "release": null,
       "status": "no-github-release"
@@ -12971,7 +12584,7 @@
       "description": "— Archived crypto-asset trading engine preserving an early adaptation of Zipline for exchange backtesting and live execution.",
       "repo": "scrtlabs/catalyst",
       "repo_url": "https://github.com/scrtlabs/catalyst",
-      "stars": 2559,
+      "stars": 2560,
       "archived": true,
       "release": null,
       "status": "no-github-release"
@@ -12988,7 +12601,7 @@
       "description": "— Archived event-driven trading library retained for studying its original backtesting broker and order-execution models.",
       "repo": "gbeced/pyalgotrade",
       "repo_url": "https://github.com/gbeced/pyalgotrade",
-      "stars": 4678,
+      "stars": 4684,
       "archived": true,
       "release": null,
       "status": "no-github-release"
@@ -13006,7 +12619,7 @@
       "repo": "ranaroussi/qtpylib",
       "repo_url": "https://github.com/ranaroussi/qtpylib",
       "stars": 2270,
-      "archived": true,
+      "archived": false,
       "release": null,
       "status": "no-github-release"
     }
